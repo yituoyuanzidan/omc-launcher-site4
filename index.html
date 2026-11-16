@@ -560,7 +560,7 @@ footer{
 
 </style>
 
-<meta name="omc-update" content='{"latest": "1.7.68", "pc_url": "https://aka.doubaocdn.com/s/gVojAL239Z", "mobile_url": "https://aka.doubaocdn.com/s/bwrmetFsLs", "notes": "1.7.68 修的是「下载时勾了 Fabric API，进游戏还是缺前置」。表面看是前置没装上，底下还有一层：启动器生成的 Fabric 版本 json 里 8 条库全都没有 downloads.artifact，而拼 classpath 只认这个字段，fabric-loader、sponge-mixin、intermediary、asm 全被漏掉，一启动就报 ClassNotFoundException: net.fabricmc.loader.impl.launch.knot.KnotClient，Fabric 根本没起来，依赖 Fabric API 的模组自然全缺前置。现在安装加载器时会按 maven 坐标把 path 和 url 补进版本 json；已经装坏的旧版本不用重装，启动拼 classpath 时也会按坐标推算。实测 1.21.11-Fabric：Loading Minecraft 1.21.11 with Fabric Loader 0.20.1，aiminds 与 fabric-api 0.141.6+1.21.11 同时加载，正常进主界面。第二处是时序：以前勾选后刚下发下载任务就紧跟着启动，2.4 MB 的 jar 往往晚两分钟才写完，第一次进游戏必然缺前置；现在必须等它真正落地才继续启动，进度条同步显示。判定也收紧了：文件名要带 +对应 MC 版本、文件大于 300 KB，否则当没装；版本不符的旧 jar 改名 .bak 保留。下载走 Modrinth 与 Fabric 官方 maven 两个源，都失败会弹窗说明。顺手修掉了「在下载页点开模组或光影详情直接报TypeError: unexpected keyword argument project_type 退出」的崩溃。模组列表、单个与批量启停、冲突检测、启动前扫描、版本快照统一按实例 mods 目录取。这轮包：安装包 235.7 MB、解压版 235.7 MB（2467 个文件）；Win7 老系统版这一轮没重打，还是 1.7.66。"}'>
+<meta name="omc-update" content='{"latest": "1.7.69", "pc_url": "https://aka.doubaocdn.com/s/kHPHTU1Oqj", "mobile_url": "https://aka.doubaocdn.com/s/bwrmetFsLs", "notes": "1.7.69 修的是「更新完桌面快捷方式消失」。真因三条：快捷方式只判断文件在不在、从不看它指向哪儿；更新脚本只覆盖文件、从不校正图标；安装器自测会往真实桌面写图标，指向临时目录，临时目录一删就成了白纸图标。现在每次启动核对目标，指错就就地重建，改名前的旧图标只收「已经失效的自家死链」。第二处是更新失败：以前检测到旧进程还占用，仍然硬覆盖，把目录换成半新半旧，还报「已启动新版本」；现在占用即放弃整轮替换、一个文件都不改，写失败标记让界面提示手动下载。第三处是「每次打开都卡一下」：上一版为校图标每次启动都起好几次 PowerShell 读 .lnk，现在记快照，同一份 exe、图标没动就完全跳过。另外修掉清理缓存里 %p 格式化中断整段任务、三处无效转义。这轮包：安装包 236.6 MB、解压版 236.6 MB（2511 个文件）。"}'>
 
 </head>
 
@@ -576,7 +576,7 @@ footer{
 
     <span>OMC LAUNCHER</span>
 
-<span>版本 <strong>1.7.68</strong></span>
+<span>版本 <strong>1.7.69</strong></span>
 
     <span class="badge">稳定正式版</span>
 
@@ -616,11 +616,11 @@ footer{
 
     <div class="primary">
 
-      <a class="btn" href="https://aka.doubaocdn.com/s/gVojAL239Z">
+      <a class="btn" href="https://aka.doubaocdn.com/s/kHPHTU1Oqj">
 
         下载 Windows 安装包
 
-<small>exe · 235.7 MB · 1.7.68</small>
+<small>exe · 236.6 MB · 1.7.69</small>
 
       </a>
 
@@ -668,7 +668,7 @@ footer{
 
         <div class="ask">我用 Windows 电脑玩 MC</div>
 
-        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/gVojAL239Z">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://aka.doubaocdn.com/s/L42bpsonWY">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://aka.doubaocdn.com/s/wX1KhiguWf">老系统专用版</a>。</div>
+        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/kHPHTU1Oqj">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://aka.doubaocdn.com/s/leJ0iwm6Dy">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://aka.doubaocdn.com/s/wX1KhiguWf">老系统专用版</a>。</div>
 
       </div>
 
@@ -736,21 +736,21 @@ footer{
 
       <div class="card">
 
-<h3>Windows 版 <span class="wh">x64 · 235.7 MB</span></h3>
+<h3>Windows 版 <span class="wh">x64 · 236.6 MB</span></h3>
 
         <p>推荐下安装包：纸箱图标那个 exe，双击进安装界面，能选安装位置、要不要建桌面快捷方式和开始菜单、装完要不要立刻打开，带进度条和百分比，装完就是能用的启动器。想要免安装就下解压版 zip，解压即用。光影、存档、数据包、模组都能在里面下和装，带自动更新。需要 Windows 10 / 11（64 位）。</p>
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/gVojAL239Z">下载安装包（推荐）</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/kHPHTU1Oqj">下载安装包（推荐）</a>
 
-          <a class="go" href="https://aka.doubaocdn.com/s/L42bpsonWY">下载 OMC启动器-1.7.68.zip</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/leJ0iwm6Dy">下载 OMC启动器-1.7.69.zip</a>
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/gVojAL239Z">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/kHPHTU1Oqj">复制完整链接</button>
 
         </div>
 
-        <p style="font-size:12.5px;color:var(--muted)"><b>安装包不用担心文件名</b>：下下来双击就能装，装完桌面和开始菜单里都叫「OMC 启动器」。下载地址是短链，浏览器有时会把文件存成一串字母；下的是安装包就照样双击；下的是解压版 zip，改名不影响内容，想对上哈希值就把文件名改成 <span class="tag">OMC启动器-1.7.68.zip</span> 再算。</p>
+        <p style="font-size:12.5px;color:var(--muted)"><b>安装包不用担心文件名</b>：下下来双击就能装，装完桌面和开始菜单里都叫「OMC 启动器」。下载地址是短链，浏览器有时会把文件存成一串字母；下的是安装包就照样双击；下的是解压版 zip，改名不影响内容，想对上哈希值就把文件名改成 <span class="tag">OMC启动器-1.7.69.zip</span> 再算。</p>
 
         <details>
 
@@ -758,11 +758,11 @@ footer{
 
           <div class="dbody">
 
-<div class="hash">0221FF11677A7257764AB55872F73B4982937663C838B9258BE10D2E77E12E82</div>
+<div class="hash">EDCB4B11DF6C6DF761B7854DD569C3C0FAF752A2CCD12FFB8441BE6037C02231</div>
 
             <div style="font-size:12.5px;color:var(--muted);margin-top:8px;font-family:Consolas,monospace">
 
-Windows: Get-FileHash .\OMC启动器-1.7.68.zip -Algorithm SHA256
+Windows: Get-FileHash .\OMC启动器-1.7.69.zip -Algorithm SHA256
 
             </div>
 
@@ -980,6 +980,44 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
 
 
 <section class="upd">
+    <h2>1.7.69 更新了什么<em>2026-11-16</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>更新完桌面快捷方式「消失」的根因，三条一起修</b>：一是旧代码只看
+<span class="tag">.lnk</span> 文件在不在，从不看它指向哪儿，所以目标被删、安装目录换了都算「有图标」；
+二是更新脚本只 robocopy 覆盖文件、重启，从不校正快捷方式；三是安装器自测会往真实桌面和开始菜单写图标，
+指向临时目录，测试目录一删，用户桌面上就剩一个白纸图标。现在启动时核对 TargetPath，指错就地重建；
+改名前的旧图标只收「已经失效的自家死链」，指向另一份仍能用的 OMC 一律不动。</span></div>
+
+      <div><i></i><span><b>更新失败会把目录换成半新半旧，还谎报「已启动新版本」</b>：日志里能看到
+「主程序仍被占用，仍继续尝试替换」，然后 robocopy 连试 8 次、84 秒后放弃——此时
+<span class="tag">_internal</span> 已经被新包覆盖，主程序还是旧的，目录直接坏掉。现在检测到占用就
+<b>放弃整轮替换、一个文件都不改</b>，写失败标记、进度写「失败」，界面提示手动下载；重试次数也从 8 轮收到 3 轮。</span></div>
+
+      <div><i></i><span><b>每次打开都卡一下</b>：上一版为了校图标，每次启动都起好几次
+<span class="tag">PowerShell</span> 去读 .lnk 指向哪儿，一次一两秒，还和界面抢 CPU。现在把核对结果记成快照，
+同一份 exe、图标文件也没被动过就直接跳过，<b>一个外部进程都不起</b>；只有更新换目录、图标被删被改时才真去核对。
+设置页那条状态也不再在界面线程里等 PowerShell。</span></div>
+
+      <div><i></i><span><b>清理缓存会中途断掉</b>：进度条那段格式化字符串写错，把 Qt 的
+<span class="tag">%p</span> 当成 Python 格式符，每次进度回调都抛
+<span class="tag">TypeError: unsupported format character 'p'</span>，整段清理直接中断。已修。</span></div>
+
+      <div><i></i><span><b>三处无效转义</b>：<span class="tag">D:\MC</span>、<span class="tag">D:\OMCData</span>
+在普通字符串里被当成转义序列，Python 3.12+ 每次都刷 SyntaxWarning，将来会变成硬错误。已改成原始字符串。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>236.6 MB</b>（双击安装，装完 <b>2514 个文件</b>，
+SHA256 <span class="tag">A235F11D…9864</span>）、解压版 <b>236.6 MB</b>
+（2511 个文件，SHA256 <span class="tag">EDCB4B11…2231</span>）。两个 Windows 包版本号都是
+<b>1.7.69</b>。<b>Win7 老系统版这一轮没重打，还是 1.7.66</b>；<b>Linux 和 macOS 还是 1.7.64</b>，
+链接和哈希都没变。</span></div>
+
+    </div>
+
+  </section>
+
+  <section class="upd">
     <h2>1.7.68 更新了什么<em>2026-11-16</em></h2>
 
     <div class="ulist">
@@ -1013,9 +1051,9 @@ aiminds 与 fabric-api 0.141.6+1.21.11 同时加载，正常进主界面。</spa
       <div><i></i><span><b>模组相关页面统一按实例目录取 mods</b>：模组列表、单个与批量启停、
 冲突检测、启动前扫描、版本快照，整合包或隔离实例不再按全局 mods 误判「缺前置」。</span></div>
 
-      <div><i></i><span><b>这次的包</b>：安装包 <b>235.7 MB</b>（双击安装，装完 <b>2469 个文件</b>，
-SHA256 <span class="tag">C7B8F77C…EB1D</span>）、解压版 <b>235.7 MB</b>
-（2467 个文件，SHA256 <span class="tag">0221FF11…2E82</span>）。两个 Windows 包版本号都是
+      <div><i></i><span><b>这次的包</b>：安装包 <b>236.6 MB</b>（双击安装，装完 <b>2514 个文件</b>，
+SHA256 <span class="tag">A235F11D…9864</span>）、解压版 <b>236.6 MB</b>
+（2511 个文件，SHA256 <span class="tag">EDCB4B11…2231</span>）。两个 Windows 包版本号都是
 <b>1.7.68</b>。<b>Win7 老系统版这一轮没重打，还是 1.7.66</b>；<b>Linux 和 macOS 还是 1.7.64</b>，
 链接和哈希都没变。</span></div>
 
@@ -1608,7 +1646,7 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
 
   <footer>
 
-<span>OMC LAUNCHER 1.7.68</span>
+<span>OMC LAUNCHER 1.7.69</span>
 
     <span>Windows 10/11 x64 · 另有 Win7/8/8.1 老系统版</span>
 
@@ -1853,11 +1891,11 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
 /* ===== 下载点击统计（只记平台和版本，不影响下载，也不记 IP） ===== */
 (function(){
   var U = 'https://ntfy.sh/omc-stat-7k2p9m4v-dl';
-var V = '1.7.68';
+var V = '1.7.69';
   var MAP = {
-    'L42bpsonWY': 'win',
+    'leJ0iwm6Dy': 'win',
     'wX1KhiguWf': 'win7',
-    'gVojAL239Z': 'setup',
+    'kHPHTU1Oqj': 'setup',
     'aYIedVzw8T': 'linux',
     'sCIh8Oefxf': 'mac-arm',
     'YeQkMpuoJK': 'mac-intel',
