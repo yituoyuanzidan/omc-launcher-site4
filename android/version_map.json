@@ -1,20 +1,20 @@
 [
   {
     "type": "release",
-    "versionCode": 1706902,
-    "versionName": "1.7.69-omc.2",
+    "versionCode": 1706903,
+    "versionName": "1.7.69-omc.3",
     "date": "2026.12.17",
     "description": [
       {
         "lang": "zh_CN",
-        "text": "OMC 安卓端 1.7.69-omc.2（自有 UI 版）。\n1. 全新自有 OMC 暗紫主题首页，启动后直接进入，不再使用 FCL 原主页\n2. 首页支持版本列表读取与一键启动游戏\n3. 首页支持公告、版本更新检查与下载、OMC 目录查看、清理日志\n4. FCL 仅保留启动运行核心与高级管理，点击首页「高级管理」进入\n5. 保留 omc.1 的 OMC 品牌、包名、存储目录与更新链路"
+        "text": "OMC 安卓端 1.7.69-omc.3。\n1. 自有首页新增「下载版本」：内置版本清单、正式版/快照筛选、搜索与自定义版本名，一键下载安装原版游戏并显示实时进度\n2. 新增删除已安装版本（两次确认）\n3. 新增自有账号管理：添加离线账号、切换账号、删除账号，启动前自动检查账号\n4. 日常下载、安装、启动、删版本、账号管理全部在自有 OMC 界面完成，无需进入 FCL 界面\n5. FCL 仅作为内置启动运行核心"
       },
       {
         "lang": "en",
-        "text": "OMC Android 1.7.69-omc.2 with a custom OMC UI.\n1. New custom OMC dark-purple home screen is the default entry instead of the FCL home UI\n2. Home lists installed versions and launches the game with one tap\n3. Home shows announcements, checks updates with download, shows OMC folder and clears logs\n4. FCL is kept only for the launch/runtime core and advanced management via the Advanced button\n5. Keeps omc.1 branding, package name, storage folder and update channel"
+        "text": "OMC Android 1.7.69-omc.3.\n1. Built-in version downloader: version manifest, release/snapshot filter, search, custom name, one-tap install with live progress\n2. Delete installed versions with two-step confirmation\n3. Built-in account management: add offline accounts, switch and remove accounts, account check before launch\n4. Download, install, launch, delete and account management all work in the custom OMC UI without opening FCL screens\n5. FCL is kept only as the internal launch/runtime core"
       }
     ],
-    "netdiskUrl": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.2/OMC-Launcher-Android-1.7.69-omc2-arm64-v8a.apk",
-    "url": "https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.2/OMC-Launcher-Android-1.7.69-omc2-arm64-v8a.apk"
+    "netdiskUrl": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.3/OMC-Launcher-Android-1.7.69-omc3-arm64-v8a.apk",
+    "url": "https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.3/OMC-Launcher-Android-1.7.69-omc3-arm64-v8a.apk"
   }
 ]
