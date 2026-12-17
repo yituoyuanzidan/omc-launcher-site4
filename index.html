@@ -560,7 +560,7 @@ footer{
 
 </style>
 
-<meta name="omc-update" content='{"latest": "1.7.69", "pc_url": "https://aka.doubaocdn.com/s/kHPHTU1Oqj", "mobile_url": "https://aka.doubaocdn.com/s/bwrmetFsLs", "notes": "1.7.69 修的是「更新完桌面快捷方式消失」。真因三条：快捷方式只判断文件在不在、从不看它指向哪儿；更新脚本只覆盖文件、从不校正图标；安装器自测会往真实桌面写图标，指向临时目录，临时目录一删就成了白纸图标。现在每次启动核对目标，指错就就地重建，改名前的旧图标只收「已经失效的自家死链」。第二处是更新失败：以前检测到旧进程还占用，仍然硬覆盖，把目录换成半新半旧，还报「已启动新版本」；现在占用即放弃整轮替换、一个文件都不改，写失败标记让界面提示手动下载。第三处是「每次打开都卡一下」：上一版为校图标每次启动都起好几次 PowerShell 读 .lnk，现在记快照，同一份 exe、图标没动就完全跳过。另外修掉清理缓存里 %p 格式化中断整段任务、三处无效转义。这轮包：安装包 236.6 MB、解压版 236.6 MB（2511 个文件）。"}'>
+<meta name="omc-update" content='{"latest": "1.7.69", "pc_url": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe", "mobile_url": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk", "notes": "1.7.69 修的是「更新完桌面快捷方式消失」。真因三条：快捷方式只判断文件在不在、从不看它指向哪儿；更新脚本只覆盖文件、从不校正图标；安装器自测会往真实桌面写图标，指向临时目录，临时目录一删就成了白纸图标。现在每次启动核对目标，指错就就地重建，改名前的旧图标只收「已经失效的自家死链」。第二处是更新失败：以前检测到旧进程还占用，仍然硬覆盖，把目录换成半新半旧，还报「已启动新版本」；现在占用即放弃整轮替换、一个文件都不改，写失败标记让界面提示手动下载。第三处是「每次打开都卡一下」：上一版为校图标每次启动都起好几次 PowerShell 读 .lnk，现在记快照，同一份 exe、图标没动就完全跳过。另外修掉清理缓存里 %p 格式化中断整段任务、三处无效转义。这轮包：安装包 236.6 MB、解压版 231.7 MB（2511 个文件）。"}'>
 
 </head>
 
@@ -616,7 +616,7 @@ footer{
 
     <div class="primary">
 
-      <a class="btn" href="https://aka.doubaocdn.com/s/kHPHTU1Oqj">
+      <a class="btn" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe">
 
         下载 Windows 安装包
 
@@ -624,7 +624,7 @@ footer{
 
       </a>
 
-      <a class="btn ghost" href="https://aka.doubaocdn.com/s/aYIedVzw8T">
+      <a class="btn ghost" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/linux-v1.7.64/OMC-Linux-x64-1.7.64.tar.gz">
 
         下载 Linux 版
 
@@ -676,7 +676,7 @@ footer{
 
         <div class="ask">我用 Windows 电脑玩 MC</div>
 
-        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/kHPHTU1Oqj">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://aka.doubaocdn.com/s/leJ0iwm6Dy">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://aka.doubaocdn.com/s/wX1KhiguWf">老系统专用版</a>。</div>
+        <div class="ans">下 <a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-x64-1.7.69.zip">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-win7-v1.7.66/OMC-Win7-x64-1.7.66.zip">老系统专用版</a>。</div>
 
       </div>
 
@@ -700,7 +700,7 @@ footer{
 
         <div class="ask">我用 Linux（Ubuntu / Debian / 国产 Linux）玩 MC</div>
 
-        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/aYIedVzw8T">Linux 版</a>。解压后进目录运行 <span class="tag">./OMC</span> 就能开，界面和 Windows 版一模一样。依赖库已经全打进去了，不用额外装 Qt。</div>
+        <div class="ans">下 <a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/linux-v1.7.64/OMC-Linux-x64-1.7.64.tar.gz">Linux 版</a>。解压后进目录运行 <span class="tag">./OMC</span> 就能开，界面和 Windows 版一模一样。依赖库已经全打进去了，不用额外装 Qt。</div>
 
       </div>
 
@@ -750,15 +750,15 @@ footer{
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/kHPHTU1Oqj">下载安装包（推荐）</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe">下载安装包（推荐）</a>
 
-          <a class="go" href="https://aka.doubaocdn.com/s/leJ0iwm6Dy">下载 OMC启动器-1.7.69.zip</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-x64-1.7.69.zip">下载 OMC-Windows-x64-1.7.69.zip</a>
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/kHPHTU1Oqj">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe">复制完整链接</button>
 
         </div>
 
-        <p style="font-size:12.5px;color:var(--muted)"><b>安装包不用担心文件名</b>：下下来双击就能装，装完桌面和开始菜单里都叫「OMC 启动器」。下载地址是短链，浏览器有时会把文件存成一串字母；下的是安装包就照样双击；下的是解压版 zip，改名不影响内容，想对上哈希值就把文件名改成 <span class="tag">OMC启动器-1.7.69.zip</span> 再算。</p>
+        <p style="font-size:12.5px;color:var(--muted)"><b>文件名就是下载后的名字</b>：安装包下下来叫 <span class="tag">OMC-Windows-Setup-1.7.69.exe</span>，双击就能装，装完桌面和开始菜单里都叫「OMC 启动器」；解压版叫 <span class="tag">OMC-Windows-x64-1.7.69.zip</span>，解压后双击里面的 <span class="tag">OMC.exe</span> 即用。下载走 GitHub Release 直链，浏览器保存的文件名和上面一致，不用改名。</p>
 
         <details>
 
@@ -766,11 +766,19 @@ footer{
 
           <div class="dbody">
 
-<div class="hash">EDCB4B11DF6C6DF761B7854DD569C3C0FAF752A2CCD12FFB8441BE6037C02231</div>
+<div class="hash">9B8B17230877A010BD6791FC6C531E6B77D0B9719DA45267FC426BA22E4F022A</div>
 
             <div style="font-size:12.5px;color:var(--muted);margin-top:8px;font-family:Consolas,monospace">
 
-Windows: Get-FileHash .\OMC启动器-1.7.69.zip -Algorithm SHA256
+解压版 OMC-Windows-x64-1.7.69.zip（231.7 MB，2511 个文件）<br>Windows: Get-FileHash .\OMC-Windows-x64-1.7.69.zip -Algorithm SHA256
+
+            </div>
+
+            <div class="hash" style="margin-top:10px">07D8C3D799C8F361392701EE841FD842DFF7125302CC2F51ECC5FC1DDB4B58CC</div>
+
+            <div style="font-size:12.5px;color:var(--muted);margin-top:8px;font-family:Consolas,monospace">
+
+安装包 OMC-Windows-Setup-1.7.69.exe（236.6 MB）<br>Windows: Get-FileHash .\OMC-Windows-Setup-1.7.69.exe -Algorithm SHA256
 
             </div>
 
@@ -788,9 +796,9 @@ Windows: Get-FileHash .\OMC启动器-1.7.69.zip -Algorithm SHA256
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/wX1KhiguWf">下载 OMC启动器-Win7-1.7.66.zip</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-win7-v1.7.66/OMC-Win7-x64-1.7.66.zip">下载 OMC-Win7-x64-1.7.66.zip</a>
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/wX1KhiguWf">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-win7-v1.7.66/OMC-Win7-x64-1.7.66.zip">复制完整链接</button>
 
         </div>
 
@@ -804,7 +812,7 @@ Windows: Get-FileHash .\OMC启动器-1.7.69.zip -Algorithm SHA256
 
             <div style="font-size:12.5px;color:var(--muted);margin-top:8px;font-family:Consolas,monospace">
 
-Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
+Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
             </div>
 
@@ -828,9 +836,9 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/aYIedVzw8T">下载 tar.gz</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/linux-v1.7.64/OMC-Linux-x64-1.7.64.tar.gz">下载 tar.gz</a>
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/aYIedVzw8T">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/linux-v1.7.64/OMC-Linux-x64-1.7.64.tar.gz">复制完整链接</button>
 
         </div>
 
@@ -1102,8 +1110,8 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
 在普通字符串里被当成转义序列，Python 3.12+ 每次都刷 SyntaxWarning，将来会变成硬错误。已改成原始字符串。</span></div>
 
       <div><i></i><span><b>这次的包</b>：安装包 <b>236.6 MB</b>（双击安装，装完 <b>2514 个文件</b>，
-SHA256 <span class="tag">A235F11D…9864</span>）、解压版 <b>236.6 MB</b>
-（2511 个文件，SHA256 <span class="tag">EDCB4B11…2231</span>）。两个 Windows 包版本号都是
+SHA256 <span class="tag">07D8C3D7…58CC</span>）、解压版 <b>231.7 MB</b>
+（2511 个文件，SHA256 <span class="tag">9B8B1723…022A</span>）。两个 Windows 包版本号都是
 <b>1.7.69</b>。<b>Win7 老系统版这一轮没重打，还是 1.7.66</b>；<b>Linux 还是 1.7.64</b>，
 链接和哈希都没变；<b>macOS 已更新到 1.7.69</b>（Apple 芯片 dmg 166.6 MB / zip 137.7 MB，Intel dmg 189.6 MB / zip 163.3 MB）。</span></div>
 
@@ -1987,13 +1995,13 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
   var U = 'https://ntfy.sh/omc-stat-7k2p9m4v-dl';
 var V = '1.7.69';
   var MAP = {
-    'leJ0iwm6Dy': 'win',
-    'wX1KhiguWf': 'win7',
-    'kHPHTU1Oqj': 'setup',
-    'aYIedVzw8T': 'linux',
-    'sCIh8Oefxf': 'mac-arm',
-    'YeQkMpuoJK': 'mac-intel',
-    'bwrmetFsLs': 'mobile'
+    'windows-v1.7.69/OMC-Windows-x64': 'win',
+    'windows-v1.7.69/OMC-Windows-Setup': 'setup',
+    'windows-win7-v1.7.66': 'win7',
+    'linux-v1.7.64': 'linux',
+    'macos-arm64-v1.7.69': 'mac-arm',
+    'macos-x64-v1.7.69': 'mac-intel',
+    'android-v1.7.69': 'mobile'
   };
   function kindOf(href){
     for (var k in MAP) { if (href.indexOf(k) >= 0) return MAP[k]; }
@@ -2012,7 +2020,7 @@ var V = '1.7.69';
     } catch (e) {}
   }
   document.addEventListener('click', function(ev){
-    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="doubaocdn.com"]') : null;
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="omc-launcher-site4/releases/download/"]') : null;
     if (!a) return;
     send(kindOf(a.getAttribute('href') || ''));
   }, true);
