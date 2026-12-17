@@ -1993,7 +1993,7 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
 
 /* ===== 安卓端站内直下：分片下载后合并成 APK，直接保存，不跳转别的网页 ===== */
 (function(){
-  var PARTS = ['android/omc-android-1.7.69-omc1.part1', 'android/omc-android-1.7.69-omc1.part2', 'android/omc-android-1.7.69-omc1.part3', 'android/omc-android-1.7.69-omc1.part4', 'android/omc-android-1.7.69-omc1.part5', 'android/omc-android-1.7.69-omc1.part6', 'android/omc-android-1.7.69-omc1.part7', 'android/omc-android-1.7.69-omc1.part8', 'android/omc-android-1.7.69-omc1.part9'];
+  var PARTS = ['android/omc-android-1.7.69-omc1-fbae4540.part1', 'android/omc-android-1.7.69-omc1-fbae4540.part2', 'android/omc-android-1.7.69-omc1-fbae4540.part3', 'android/omc-android-1.7.69-omc1-fbae4540.part4', 'android/omc-android-1.7.69-omc1-fbae4540.part5', 'android/omc-android-1.7.69-omc1-fbae4540.part6', 'android/omc-android-1.7.69-omc1-fbae4540.part7', 'android/omc-android-1.7.69-omc1-fbae4540.part8', 'android/omc-android-1.7.69-omc1-fbae4540.part9'];
   var NAME = 'OMC启动器-Android-1.7.69-omc1-arm64-v8a.apk';
   var blob = null, busy = false;
   function targetOf(a){ return a.querySelector('small') || a; }
@@ -2010,7 +2010,7 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
           var chunks = [];
           for (var i = 0; i < PARTS.length; i++) {
             label.textContent = '正在准备安装包 ' + (i + 1) + '/' + PARTS.length + '…';
-            var r = await fetch(PARTS[i] + '?v=1.7.69-omc1', { cache: 'force-cache' });
+            var r = await fetch(PARTS[i], { cache: 'force-cache' });
             if (!r.ok) throw new Error('HTTP ' + r.status);
             chunks.push(await r.blob());
           }
