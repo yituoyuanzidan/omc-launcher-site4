@@ -560,7 +560,7 @@ footer{
 
 </style>
 
-<meta name="omc-update" content='{"latest": "1.7.69", "pc_url": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe", "mobile_url": "https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk", "notes": "1.7.69 修的是「更新完桌面快捷方式消失」。真因三条：快捷方式只判断文件在不在、从不看它指向哪儿；更新脚本只覆盖文件、从不校正图标；安装器自测会往真实桌面写图标，指向临时目录，临时目录一删就成了白纸图标。现在每次启动核对目标，指错就就地重建，改名前的旧图标只收「已经失效的自家死链」。第二处是更新失败：以前检测到旧进程还占用，仍然硬覆盖，把目录换成半新半旧，还报「已启动新版本」；现在占用即放弃整轮替换、一个文件都不改，写失败标记让界面提示手动下载。第三处是「每次打开都卡一下」：上一版为校图标每次启动都起好几次 PowerShell 读 .lnk，现在记快照，同一份 exe、图标没动就完全跳过。另外修掉清理缓存里 %p 格式化中断整段任务、三处无效转义。这轮包：安装包 236.6 MB、解压版 231.7 MB（2511 个文件）。"}'>
+<meta name="omc-update" content='{"latest": "1.7.69", "pc_url": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe", "mobile_url": "https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk", "notes": "1.7.69 修的是「更新完桌面快捷方式消失」。真因三条：快捷方式只判断文件在不在、从不看它指向哪儿；更新脚本只覆盖文件、从不校正图标；安装器自测会往真实桌面写图标，指向临时目录，临时目录一删就成了白纸图标。现在每次启动核对目标，指错就就地重建，改名前的旧图标只收「已经失效的自家死链」。第二处是更新失败：以前检测到旧进程还占用，仍然硬覆盖，把目录换成半新半旧，还报「已启动新版本」；现在占用即放弃整轮替换、一个文件都不改，写失败标记让界面提示手动下载。第三处是「每次打开都卡一下」：上一版为校图标每次启动都起好几次 PowerShell 读 .lnk，现在记快照，同一份 exe、图标没动就完全跳过。另外修掉清理缓存里 %p 格式化中断整段任务、三处无效转义。这轮包：安装包 236.6 MB、解压版 231.7 MB（2511 个文件）。"}'>
 
 </head>
 
@@ -640,7 +640,7 @@ footer{
 
       </a>
 
-      <a class="btn ghost" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk" data-apk-download>
+      <a class="btn ghost" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk" data-apk-download>
 
         下载安卓版
 
@@ -934,19 +934,19 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
       <div class="card">
 
-        <h3>安卓版 <span class="wh">APK · 161 MB · 1.7.69-omc.4</span></h3>
+        <h3>安卓版 <span class="wh">APK · 161 MB · 1.7.69-omc.5</span></h3>
 
         <p>OMC 启动器安卓端，在手机上直接启动 Minecraft Java 版，不依赖电脑。基于 FCL 1.3.4.5 修改适配：OMC 图标和名字、包名 <span class="tag">com.omc.launcher</span>（可与原版 FCL 共存）、默认游戏目录 <span class="tag">/sdcard/OMC</span>；JRE、渲染器、控制器布局沿用 FCL。需要 Android 8.0+、arm64-v8a 设备。</p>
 
         <div class="dlrow">
 
-          <a class="go" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk" data-apk-download>下载安卓版 APK（高速线路）</a>
+          <a class="go" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk" data-apk-download>下载安卓版 APK（高速线路）</a>
 
-          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk">GitHub 原链</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk">GitHub 原链</a>
 
           <a class="go" href="#android">安装与迁移说明</a>
 
-          <button class="copy" type="button" data-copy="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk">复制完整链接</button>
 
         </div>
 
@@ -1012,11 +1012,11 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
     <div class="dlrow" style="margin-top:16px">
 
-      <a class="go" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk" data-apk-download>下载 OMC启动器-Android-1.7.69-omc.4（高速线路）</a>
+      <a class="go" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk" data-apk-download>下载 OMC启动器-Android-1.7.69-omc.5（高速线路）</a>
 
-      <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk">GitHub 原链</a>
+      <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk">GitHub 原链</a>
 
-      <button class="copy" type="button" data-copy="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk">复制 APK 链接</button>
+      <button class="copy" type="button" data-copy="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk">复制 APK 链接</button>
 
     </div>
 
