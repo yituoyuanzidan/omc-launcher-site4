@@ -640,7 +640,7 @@ footer{
 
       </a>
 
-      <a class="btn ghost" href="#android">
+      <a class="btn ghost" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>
 
         下载安卓版
 
@@ -940,7 +940,7 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
         <div class="dlrow">
 
-          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">下载安卓版 APK（推荐）</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>下载安卓版 APK（推荐）</a>
 
           <a class="go" href="#android">安装与迁移说明</a>
 
@@ -1010,7 +1010,7 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
     <div class="dlrow" style="margin-top:16px">
 
-      <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">下载 OMC启动器-Android-1.7.69-omc.1</a>
+      <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>下载 OMC启动器-Android-1.7.69-omc.1</a>
 
       <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">复制 APK 链接</button>
 
@@ -1988,6 +1988,47 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
 
   document.body.appendChild(qrScript);
 
+})();
+
+
+/* ===== 安卓端站内直下：分片下载后合并成 APK，直接保存，不跳转别的网页 ===== */
+(function(){
+  var PARTS = ['android/omc-android-1.7.69-omc1.part1', 'android/omc-android-1.7.69-omc1.part2', 'android/omc-android-1.7.69-omc1.part3', 'android/omc-android-1.7.69-omc1.part4', 'android/omc-android-1.7.69-omc1.part5', 'android/omc-android-1.7.69-omc1.part6', 'android/omc-android-1.7.69-omc1.part7', 'android/omc-android-1.7.69-omc1.part8', 'android/omc-android-1.7.69-omc1.part9'];
+  var NAME = 'OMC启动器-Android-1.7.69-omc1-arm64-v8a.apk';
+  var blob = null, busy = false;
+  function targetOf(a){ return a.querySelector('small') || a; }
+  document.addEventListener('click', function(ev){
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[data-apk-download]') : null;
+    if (!a) return;
+    ev.preventDefault();
+    if (busy) return;
+    busy = true;
+    var label = targetOf(a), old = label.textContent;
+    (async function(){
+      try {
+        if (!blob) {
+          var chunks = [];
+          for (var i = 0; i < PARTS.length; i++) {
+            label.textContent = '正在准备安装包 ' + (i + 1) + '/' + PARTS.length + '…';
+            var r = await fetch(PARTS[i] + '?v=1.7.69-omc1', { cache: 'force-cache' });
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            chunks.push(await r.blob());
+          }
+          blob = new Blob(chunks, { type: 'application/vnd.android.package-archive' });
+        }
+        var u = URL.createObjectURL(blob);
+        var x = document.createElement('a');
+        x.href = u; x.download = NAME; x.style.display = 'none';
+        document.body.appendChild(x); x.click(); x.remove();
+        setTimeout(function(){ URL.revokeObjectURL(u); }, 120000);
+        label.textContent = '已开始下载 · 161 MB';
+        setTimeout(function(){ label.textContent = old; }, 7000);
+      } catch (err) {
+        label.textContent = old;
+        if (confirm('站内直下没成功，改用备用下载？')) { window.location.href = a.getAttribute('href'); }
+      } finally { busy = false; }
+    })();
+  }, false);
 })();
 
 /* ===== 下载点击统计（只记平台和版本，不影响下载，也不记 IP） ===== */
