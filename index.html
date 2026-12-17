@@ -636,7 +636,7 @@ footer{
 
         下载 macOS 版
 
-        <small>zip · 69.1 MB · Apple 芯片</small>
+        <small>dmg · 166.6 MB · 1.7.69 · Apple 芯片</small>
 
       </a>
 
@@ -708,7 +708,7 @@ footer{
 
         <div class="ask">我用 Mac（M1 / M2 / M3 / M4 芯片）玩 MC</div>
 
-        <div class="ans">下 <a href="#mac">macOS 版（Apple 芯片）</a>。解压得到 <span class="tag">OMC.app</span>，拖进「应用程序」就行。第一次打开请右键点图标选「打开」，因为没买苹果开发者签名；之后双击就正常了。</div>
+        <div class="ans">下 <a href="#mac">macOS 版（Apple 芯片 · 1.7.69）</a>，.dmg 双击打开后把 <span class="tag">OMC.app</span> 拖进「应用程序」就行（也有 zip 解压版）。第一次打开请右键点图标选「打开」，因为没买苹果开发者签名；之后双击就正常了。如果提示「已损坏，无法打开」，打开「终端」执行 <span class="tag">sudo xattr -dr com.apple.quarantine /Applications/OMC.app</span>，再双击就能开。</div>
 
       </div>
 
@@ -824,7 +824,7 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
 
         <h3>Linux 版 <span class="wh">x64 · 226.9 MB</span></h3>
 
-        <p>Linux 版现在是 <b>1.7.64</b>（这一轮只重打了 Windows 三个包，Linux 和 macOS 下一轮再跟）。1.7.64 的内容：自定义下载、今日人品、一键优化、工具页三行铺开、好友申请与黑名单、主页、个性化这些都在里面。Ubuntu / Debian / Mint 这类 64 位桌面发行版都能跑，解压后进目录运行 ./OMC，Qt 依赖已经全打进去了。包体 226.9 MB，和上一版持平，没有新增依赖。两个包都是在 Linux 机器上现打并离屏跑过 12 秒的，不是交叉编译。</p>
+        <p>Linux 版现在是 <b>1.7.64</b>（这一轮只重打了 Windows 三个包，Linux 下一轮再跟；macOS 已单独更新到 1.7.69）。1.7.64 的内容：自定义下载、今日人品、一键优化、工具页三行铺开、好友申请与黑名单、主页、个性化这些都在里面。Ubuntu / Debian / Mint 这类 64 位桌面发行版都能跑，解压后进目录运行 ./OMC，Qt 依赖已经全打进去了。包体 226.9 MB，和上一版持平，没有新增依赖。两个包都是在 Linux 机器上现打并离屏跑过 12 秒的，不是交叉编译。</p>
 
         <div class="dlrow">
 
@@ -856,23 +856,31 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
 
       <div class="card" id="mac">
 
-        <h3>macOS 版 <span class="wh">Apple 芯片 · Intel</span></h3>
+        <h3>macOS 版 <span class="wh">Apple 芯片 · Intel · 1.7.69</span></h3>
 
-        <p>macOS 版现在是 <b>1.7.64</b>（这一轮只重打了 Windows 三个包）。1.7.64 这一版的十二处改动都在里面。解压后把 <b>OMC.app</b> 拖进「应用程序」就能用。两条链接分别对应 Apple 芯片（M1/M2/M3/M4）和 Intel 芯片，装错架构会提示「应用程序无法打开」。系统要求 macOS 11 及以上。这两个包是在 GitHub 的 macOS 机器上现打出来的，不是交叉编译，所以能正常跑。</p>
+        <p>macOS 版已更新到 <b>1.7.69</b>，和 Windows 版同一个版本号，1.7.64 到 1.7.69 的全部改动都在里面。每个芯片各有两个包：<b>.dmg</b> 双击打开后把 <b>OMC.app</b> 拖进「应用程序」；<b>.zip</b> 解压出来同样是 OMC.app。Apple 芯片（M1/M2/M3/M4）和 Intel 芯片不能混用，装错架构会提示「应用程序无法打开」。系统要求 macOS 11 及以上。包是在 GitHub 的 macOS 构建机上现打的，不是交叉编译；文件托管在本站仓库的 GitHub Release 上，不用登录就能下。</p>
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/sCIh8Oefxf">下载 · Apple 芯片 69.1 MB</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/macos-arm64-v1.7.69/OMC-macOS-1.7.69-arm64.dmg">下载 · Apple 芯片 dmg 166.6 MB</a>
 
-          <a class="go" href="https://aka.doubaocdn.com/s/YeQkMpuoJK">下载 · Intel 74.4 MB</a>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/macos-x64-v1.7.69/OMC-macOS-1.7.69-x64.dmg">下载 · Intel dmg 189.6 MB</a>
 
         </div>
 
         <div class="dlrow">
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/sCIh8Oefxf">复制 Apple 芯片链接</button>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/macos-arm64-v1.7.69/OMC-macOS-1.7.69-arm64.zip">下载 · Apple 芯片 zip 137.7 MB</a>
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/YeQkMpuoJK">复制 Intel 链接</button>
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/macos-x64-v1.7.69/OMC-macOS-1.7.69-x64.zip">下载 · Intel zip 163.3 MB</a>
+
+        </div>
+
+        <div class="dlrow">
+
+          <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/macos-arm64-v1.7.69/OMC-macOS-1.7.69-arm64.dmg">复制 Apple 芯片链接</button>
+
+          <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/macos-x64-v1.7.69/OMC-macOS-1.7.69-x64.dmg">复制 Intel 链接</button>
 
         </div>
 
@@ -882,17 +890,25 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
 
           <div class="dbody">
 
-            <div class="hash">C5BEB109D647FD475B7E8192145F2C1D936B601E9C3D734A9C9EAE7DB2A33530</div>
+            <div class="hash">1D5FCF36DD248A7975DCBF47340A2947C687BCFFE4707DB297348BBB064D4558</div>
 
-            <div style="font-size:12.5px;color:var(--muted);margin-top:4px">↑ Apple 芯片 OMC-macOS-arm64-1.7.64.zip</div>
+            <div style="font-size:12.5px;color:var(--muted);margin-top:4px">↑ Apple 芯片 OMC-macOS-1.7.69-arm64.dmg</div>
 
-            <div class="hash" style="margin-top:10px">4B2C59873F38F69BE239EC5F197B4541D17FA369B2B6504D408DE97281A715F0</div>
+            <div class="hash" style="margin-top:10px">1DC2A929467FD5DC4E93BB5F288654987E54E033D8F533F762DE29169A4F34DF</div>
 
-            <div style="font-size:12.5px;color:var(--muted);margin-top:4px">↑ Intel OMC-macOS-x64-1.7.64.zip</div>
+            <div style="font-size:12.5px;color:var(--muted);margin-top:4px">↑ Apple 芯片 OMC-macOS-1.7.69-arm64.zip</div>
+
+            <div class="hash" style="margin-top:10px">C9E34D55F8AB067AD3A0F6BFBFB4EAB59D6FC1B8E605C558439C39F3F88991B9</div>
+
+            <div style="font-size:12.5px;color:var(--muted);margin-top:4px">↑ Intel OMC-macOS-1.7.69-x64.dmg</div>
+
+            <div class="hash" style="margin-top:10px">0C19E1371915F25CD1A1B1AA1D1918827F67BC20C646F44C9F8BEA0915835B43</div>
+
+            <div style="font-size:12.5px;color:var(--muted);margin-top:4px">↑ Intel OMC-macOS-1.7.69-x64.zip</div>
 
             <div style="font-size:12.5px;color:var(--muted);margin-top:8px;font-family:Consolas,monospace">
 
-              macOS: shasum -a 256 OMC-macOS-arm64-1.7.64.zip
+              macOS: shasum -a 256 OMC-macOS-1.7.69-arm64.dmg
 
             </div>
 
@@ -902,7 +918,7 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
 
         <div style="font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.7">
 
-          GitHub 备用直链：<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/tag/macos-arm64-v1.7.64">Apple 芯片</a> · <a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/tag/macos-x64-v1.7.64">Intel</a>　｜　没做苹果签名，首次打开请右键图标 →「打开」
+          GitHub Release 页：<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/tag/macos-arm64-v1.7.69">Apple 芯片</a> · <a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/tag/macos-x64-v1.7.69">Intel</a>　｜　没做苹果签名，首次打开请右键图标 →「打开」；提示「已损坏」时在终端执行 <span class="tag">sudo xattr -dr com.apple.quarantine /Applications/OMC.app</span> 再双击
 
         </div>
 
@@ -1088,8 +1104,8 @@ Windows: Get-FileHash .\OMC启动器-Win7-1.7.66.zip -Algorithm SHA256
       <div><i></i><span><b>这次的包</b>：安装包 <b>236.6 MB</b>（双击安装，装完 <b>2514 个文件</b>，
 SHA256 <span class="tag">A235F11D…9864</span>）、解压版 <b>236.6 MB</b>
 （2511 个文件，SHA256 <span class="tag">EDCB4B11…2231</span>）。两个 Windows 包版本号都是
-<b>1.7.69</b>。<b>Win7 老系统版这一轮没重打，还是 1.7.66</b>；<b>Linux 和 macOS 还是 1.7.64</b>，
-链接和哈希都没变。</span></div>
+<b>1.7.69</b>。<b>Win7 老系统版这一轮没重打，还是 1.7.66</b>；<b>Linux 还是 1.7.64</b>，
+链接和哈希都没变；<b>macOS 已更新到 1.7.69</b>（Apple 芯片 dmg 166.6 MB / zip 137.7 MB，Intel dmg 189.6 MB / zip 163.3 MB）。</span></div>
 
     </div>
 
