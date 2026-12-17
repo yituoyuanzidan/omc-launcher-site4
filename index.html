@@ -1499,6 +1499,29 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
   }, true);
 })();
 
+/* ===== 历史更新按需加载 ===== */
+(function(){
+  var btn = document.getElementById('loadOldUpdates');
+  if (!btn) { return; }
+  var loading = false;
+  btn.addEventListener('click', function(){
+    if (btn.getAttribute('data-loaded') === '1') { return; }
+    if (loading) { return; }
+    loading = true;
+    btn.textContent = '加载中…';
+    fetch('update-history.html?v=170', { cache: 'force-cache' })
+      .then(function(r){ if (!r.ok) { throw new Error('HTTP ' + r.status); } return r.text(); })
+      .then(function(html){
+        var root = document.getElementById('oldUpdates');
+        if (root) { root.innerHTML = html; }
+        btn.setAttribute('data-loaded', '1');
+        btn.textContent = '已全部展开';
+        btn.disabled = true;
+      })
+      .catch(function(){ loading = false; btn.textContent = '加载失败，点击重试'; });
+  });
+})();
+
 /* ===== 下载点击统计（只记平台和版本，不影响下载，也不记 IP） ===== */
 (function(){
   var U = 'https://ntfy.sh/omc-stat-7k2p9m4v-dl';
