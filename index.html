@@ -560,7 +560,7 @@ footer{
 
 </style>
 
-<meta name="omc-update" content='{"latest": "1.7.69", "pc_url": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe", "mobile_url": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk", "notes": "1.7.69 修的是「更新完桌面快捷方式消失」。真因三条：快捷方式只判断文件在不在、从不看它指向哪儿；更新脚本只覆盖文件、从不校正图标；安装器自测会往真实桌面写图标，指向临时目录，临时目录一删就成了白纸图标。现在每次启动核对目标，指错就就地重建，改名前的旧图标只收「已经失效的自家死链」。第二处是更新失败：以前检测到旧进程还占用，仍然硬覆盖，把目录换成半新半旧，还报「已启动新版本」；现在占用即放弃整轮替换、一个文件都不改，写失败标记让界面提示手动下载。第三处是「每次打开都卡一下」：上一版为校图标每次启动都起好几次 PowerShell 读 .lnk，现在记快照，同一份 exe、图标没动就完全跳过。另外修掉清理缓存里 %p 格式化中断整段任务、三处无效转义。这轮包：安装包 236.6 MB、解压版 231.7 MB（2511 个文件）。"}'>
+<meta name="omc-update" content='{"latest": "1.7.69", "pc_url": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-v1.7.69/OMC-Windows-Setup-1.7.69.exe", "mobile_url": "https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk", "notes": "1.7.69 修的是「更新完桌面快捷方式消失」。真因三条：快捷方式只判断文件在不在、从不看它指向哪儿；更新脚本只覆盖文件、从不校正图标；安装器自测会往真实桌面写图标，指向临时目录，临时目录一删就成了白纸图标。现在每次启动核对目标，指错就就地重建，改名前的旧图标只收「已经失效的自家死链」。第二处是更新失败：以前检测到旧进程还占用，仍然硬覆盖，把目录换成半新半旧，还报「已启动新版本」；现在占用即放弃整轮替换、一个文件都不改，写失败标记让界面提示手动下载。第三处是「每次打开都卡一下」：上一版为校图标每次启动都起好几次 PowerShell 读 .lnk，现在记快照，同一份 exe、图标没动就完全跳过。另外修掉清理缓存里 %p 格式化中断整段任务、三处无效转义。这轮包：安装包 236.6 MB、解压版 231.7 MB（2511 个文件）。"}'>
 
 </head>
 
@@ -640,7 +640,7 @@ footer{
 
       </a>
 
-      <a class="btn ghost" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>
+      <a class="btn ghost" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>
 
         下载安卓版
 
@@ -940,15 +940,17 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
         <div class="dlrow">
 
-          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>下载安卓版 APK（推荐）</a>
+          <a class="go" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>下载安卓版 APK（高速线路）</a>
+
+          <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">GitHub 原链</a>
 
           <a class="go" href="#android">安装与迁移说明</a>
 
-          <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">复制完整链接</button>
 
         </div>
 
-        <p style="font-size:12.5px;color:var(--muted)"><b>首次安装：</b>把 APK 传到手机点开安装，允许浏览器/文件管理器「安装未知应用」；装好后桌面图标叫「OMC启动器」。原版 FCL 的存档和模组可以从 <span class="tag">/sdcard/FCL</span> 复制到 <span class="tag">/sdcard/OMC</span> 继续用。</p>
+        <p style="font-size:12.5px;color:var(--muted)"><b>首次安装：</b>把 APK 传到手机点开安装，允许浏览器/文件管理器「安装未知应用」；装好后桌面图标叫「OMC启动器」。原版 FCL 的存档和模组可以从 <span class="tag">/sdcard/FCL</span> 复制到 <span class="tag">/sdcard/OMC</span> 继续用。下载默认走 gh-proxy.org 国内加速线路；如果这条线路打不开，点「GitHub 原链」下同一个 APK。</p>
 
       </div>
 
@@ -1010,9 +1012,11 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
     <div class="dlrow" style="margin-top:16px">
 
-      <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>下载 OMC启动器-Android-1.7.69-omc.1</a>
+      <a class="go" href="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk" data-apk-download>下载 OMC启动器-Android-1.7.69-omc.1（高速线路）</a>
 
-      <button class="copy" type="button" data-copy="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">复制 APK 链接</button>
+      <a class="go" href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">GitHub 原链</a>
+
+      <button class="copy" type="button" data-copy="https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.1/OMC-Launcher-Android-1.7.69-omc1-arm64-v8a.apk">复制 APK 链接</button>
 
     </div>
 
@@ -1990,46 +1994,6 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
 
 })();
 
-
-/* ===== 安卓端站内直下：分片下载后合并成 APK，直接保存，不跳转别的网页 ===== */
-(function(){
-  var PARTS = ['android/omc-android-1.7.69-omc1-fbae4540.part1', 'android/omc-android-1.7.69-omc1-fbae4540.part2', 'android/omc-android-1.7.69-omc1-fbae4540.part3', 'android/omc-android-1.7.69-omc1-fbae4540.part4', 'android/omc-android-1.7.69-omc1-fbae4540.part5', 'android/omc-android-1.7.69-omc1-fbae4540.part6', 'android/omc-android-1.7.69-omc1-fbae4540.part7', 'android/omc-android-1.7.69-omc1-fbae4540.part8', 'android/omc-android-1.7.69-omc1-fbae4540.part9'];
-  var NAME = 'OMC启动器-Android-1.7.69-omc1-arm64-v8a.apk';
-  var blob = null, busy = false;
-  function targetOf(a){ return a.querySelector('small') || a; }
-  document.addEventListener('click', function(ev){
-    var a = ev.target && ev.target.closest ? ev.target.closest('a[data-apk-download]') : null;
-    if (!a) return;
-    ev.preventDefault();
-    if (busy) return;
-    busy = true;
-    var label = targetOf(a), old = label.textContent;
-    (async function(){
-      try {
-        if (!blob) {
-          var chunks = [];
-          for (var i = 0; i < PARTS.length; i++) {
-            label.textContent = '正在准备安装包 ' + (i + 1) + '/' + PARTS.length + '…';
-            var r = await fetch(PARTS[i], { cache: 'force-cache' });
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            chunks.push(await r.blob());
-          }
-          blob = new Blob(chunks, { type: 'application/vnd.android.package-archive' });
-        }
-        var u = URL.createObjectURL(blob);
-        var x = document.createElement('a');
-        x.href = u; x.download = NAME; x.style.display = 'none';
-        document.body.appendChild(x); x.click(); x.remove();
-        setTimeout(function(){ URL.revokeObjectURL(u); }, 120000);
-        label.textContent = '已开始下载 · 161 MB';
-        setTimeout(function(){ label.textContent = old; }, 7000);
-      } catch (err) {
-        label.textContent = old;
-        if (confirm('站内直下没成功，改用备用下载？')) { window.location.href = a.getAttribute('href'); }
-      } finally { busy = false; }
-    })();
-  }, false);
-})();
 
 /* ===== 下载点击统计（只记平台和版本，不影响下载，也不记 IP） ===== */
 (function(){
