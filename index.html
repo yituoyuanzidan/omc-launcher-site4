@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="light">
 
 <head>
 
@@ -148,29 +148,8 @@ body{
 
 .spacer{flex:1 1 auto}
 
-.tbtn{
 
-  font-family:inherit;font-size:12px;
 
-  background:var(--stone2);
-
-  color:var(--text);
-
-  border:1px solid var(--line);
-
-  border-radius:3px;
-
-  padding:6px 11px;
-
-  cursor:pointer;
-
-  min-height:34px;
-
-}
-
-.tbtn:hover{border-color:var(--gold)}
-
-.tbtn:focus-visible{outline:3px solid var(--grass);outline-offset:2px}
 
 
 
@@ -581,9 +560,6 @@ footer{
     <span class="badge">稳定正式版</span>
 
     <span class="spacer"></span>
-
-    <button class="tbtn" id="themebtn" type="button" aria-live="polite">切到浅色</button>
-
   </div>
 
 
@@ -616,7 +592,7 @@ footer{
 
     <div class="primary">
 
-      <a class="btn" href="https://aka.doubaocdn.com/s/vbGumIb3gg">
+      <a class="btn" href="https://aka.doubaocdn.com/s/vbGumIb3gg" data-name="OMC启动器-安装包-1.7.70.exe">
 
         下载 Windows 安装包
 
@@ -676,7 +652,7 @@ footer{
 
         <div class="ask">我用 Windows 电脑玩 MC</div>
 
-        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/vbGumIb3gg">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://aka.doubaocdn.com/s/leOuTP7Kfc">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-win7-v1.7.66/OMC-Win7-x64-1.7.66.zip">老系统专用版</a>。</div>
+        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/vbGumIb3gg" data-name="OMC启动器-安装包-1.7.70.exe">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://aka.doubaocdn.com/s/leOuTP7Kfc" data-name="OMC启动器-1.7.70.zip">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-win7-v1.7.66/OMC-Win7-x64-1.7.66.zip">老系统专用版</a>。</div>
 
       </div>
 
@@ -750,9 +726,9 @@ footer{
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/vbGumIb3gg">下载安装包（推荐 · 高速线路）</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/vbGumIb3gg" data-name="OMC启动器-安装包-1.7.70.exe">下载安装包（推荐 · 高速线路）</a>
 
-          <a class="go" href="https://aka.doubaocdn.com/s/leOuTP7Kfc">下载解压版 OMC启动器-1.7.70.zip（高速线路）</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/leOuTP7Kfc" data-name="OMC启动器-1.7.70.zip">下载解压版 OMC启动器-1.7.70.zip（高速线路）</a>
 
           <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/vbGumIb3gg">复制完整链接</button>
 
@@ -1801,54 +1777,6 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
 
 (function(){
 
-  /* ---------- 主题切换 ---------- */
-
-  var root = document.documentElement;
-
-  var tbtn = document.getElementById('themebtn');
-
-  function applyTheme(t){
-
-    root.setAttribute('data-theme', t);
-
-    tbtn.textContent = (t === 'dark') ? '切到浅色' : '切到深色';
-
-  }
-
-  var saved = null;
-
-  try { saved = localStorage.getItem('omc-theme'); } catch(e){}
-
-  if (saved === 'light' || saved === 'dark') {
-
-    applyTheme(saved);
-
-  } else {
-
-    var prefersLight = false;
-
-    try {
-
-      prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-
-    } catch(e){}
-
-    applyTheme(prefersLight ? 'light' : 'dark');
-
-  }
-
-  tbtn.addEventListener('click', function(){
-
-    var next = (root.getAttribute('data-theme') === 'dark') ? 'light' : 'dark';
-
-    applyTheme(next);
-
-    try { localStorage.setItem('omc-theme', next); } catch(e){}
-
-  });
-
-
-
   /* ---------- 复制 ---------- */
 
   function flash(btn, ok){
@@ -2011,20 +1939,117 @@ SHA256 <span class="tag">90CAC2F6…116A</span>）、解压版 <b>228.5 MB</b>
 
   }
 
-  var qrScript = document.createElement('script');
-
-  qrScript.src = 'https://fastly.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js';
-
-  qrScript.async = true;
-
-  qrScript.onload = renderQr;
-
-  qrScript.onerror = qrFallback;
-
-  document.body.appendChild(qrScript);
+  function loadQrScript(){
+    if (!holder || holder.getAttribute('data-qr-loaded')) { return; }
+    holder.setAttribute('data-qr-loaded', '1');
+    var qrScript = document.createElement('script');
+    qrScript.src = 'https://fastly.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js';
+    qrScript.async = true;
+    qrScript.onload = renderQr;
+    qrScript.onerror = qrFallback;
+    document.body.appendChild(qrScript);
+  }
+  if (holder) {
+    if ('IntersectionObserver' in window) {
+      var qrObserver = new IntersectionObserver(function(entries){
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].isIntersecting) {
+            qrObserver.disconnect();
+            loadQrScript();
+            break;
+          }
+        }
+      }, { rootMargin: '300px' });
+      qrObserver.observe(holder);
+    } else {
+      window.addEventListener('load', loadQrScript, { once: true });
+    }
+  }
 
 })();
 
+
+/* ===== 高速线路：按正确文件名保存安装包/压缩包 ===== */
+(function(){
+  function saveBlob(blob, name) {
+    var a = document.createElement('a');
+    var u = URL.createObjectURL(blob);
+    a.href = u;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){ URL.revokeObjectURL(u); if (a.parentNode) a.parentNode.removeChild(a); }, 60000);
+  }
+  document.addEventListener('click', function(ev){
+    if (ev.defaultPrevented || ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) { return; }
+    var a = ev.target && ev.target.closest ? ev.target.closest('a[data-name][href*="aka.doubaocdn.com/s/"]') : null;
+    if (!a) { return; }
+    ev.preventDefault();
+    var name = a.getAttribute('data-name');
+    var url = a.getAttribute('href');
+    var oldText = a.textContent;
+    function setText(t){ a.textContent = t; }
+    function restore(){ a.textContent = oldText; }
+    var ext = name.slice(name.lastIndexOf('.')).toLowerCase();
+    (async function(){
+      var writable = null;
+      try {
+        if (window.showSaveFilePicker) {
+          var handle = null;
+          try {
+            var accept = {};
+            if (ext === '.exe') { accept['application/octet-stream'] = ['.exe']; }
+            else { accept['application/zip'] = ['.zip']; }
+            handle = await window.showSaveFilePicker({ suggestedName: name, types: [{ description: name, accept: accept }] });
+          } catch(e) {
+            if (e && e.name === 'AbortError') { return; }
+            handle = null;
+          }
+          if (handle) {
+            var res = await fetch(url, { cache: 'no-store' });
+            if (!res.ok || !res.body) { throw new Error('HTTP ' + res.status); }
+            var total = parseInt(res.headers.get('Content-Length') || '0', 10);
+            writable = await handle.createWritable();
+            var reader = res.body.getReader();
+            var loaded = 0;
+            while (true) {
+              var step = await reader.read();
+              if (step.done) { break; }
+              await writable.write(step.value);
+              loaded += step.value.length;
+              if (total) { setText('下载中 ' + Math.floor(loaded * 100 / total) + '%'); }
+            }
+            await writable.close();
+            writable = null;
+            setText('下载完成');
+            setTimeout(restore, 2500);
+            return;
+          }
+        }
+        var res2 = await fetch(url);
+        if (!res2.ok || !res2.body) { throw new Error('HTTP ' + res2.status); }
+        var total2 = parseInt(res2.headers.get('Content-Length') || '0', 10);
+        var reader2 = res2.body.getReader();
+        var chunks = [];
+        var loaded2 = 0;
+        while (true) {
+          var step2 = await reader2.read();
+          if (step2.done) { break; }
+          chunks.push(step2.value);
+          loaded2 += step2.value.length;
+          if (total2) { setText('下载中 ' + Math.floor(loaded2 * 100 / total2) + '%'); }
+        }
+        saveBlob(new Blob(chunks, { type: ext === '.exe' ? 'application/octet-stream' : 'application/zip' }), name);
+        setText('下载完成');
+        setTimeout(restore, 2500);
+      } catch(err) {
+        try { if (writable) { await writable.abort(); } } catch(e){}
+        setText('下载失败，请重试');
+        setTimeout(restore, 3000);
+      }
+    })();
+  }, true);
+})();
 
 /* ===== 下载点击统计（只记平台和版本，不影响下载，也不记 IP） ===== */
 (function(){
