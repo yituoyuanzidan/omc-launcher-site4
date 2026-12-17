@@ -1,20 +1,20 @@
 [
   {
     "type": "release",
-    "versionCode": 1706904,
-    "versionName": "1.7.69-omc.4",
+    "versionCode": 1706905,
+    "versionName": "1.7.69-omc.5",
     "date": "2026.12.17",
     "description": [
       {
         "lang": "zh_CN",
-        "text": "OMC 安卓端 1.7.69-omc.4。\n1. 修复卡顿：网络请求改为后台异步，启动不再等待公告和更新检查加载\n2. 修复更新检查：更新清单与公告支持 GitHub Pages、jsDelivr、gh-proxy 多源自动回退，失败可点击重试\n3. 更新下载同时提供加速线路和 GitHub 原链\n4. 版本列表加载改为异步，搜索加入防抖，弹层与列表操作更流畅"
+        "text": "OMC 安卓端 1.7.69-omc.5。\n1. 下载弹层新增模组、资源包、光影、世界、整合包分类\n2. 下载源与 FCL 一致：Modrinth 与 CurseForge，可一键切换\n3. 模组/资源包/光影支持选择版本后直接安装到游戏目录；世界自动解压到 saves；整合包下载后调用内置安装器导入\n4. 游戏版本新增「愚人节」与「远古版」分类"
       },
       {
         "lang": "en",
-        "text": "OMC Android 1.7.69-omc.4.\n1. Lag fix: network requests now run asynchronously in background threads, startup no longer blocks on announcements/update checks\n2. Update check fix: version map and announcements fall back across GitHub Pages, jsDelivr and gh-proxy; tap failed status to retry\n3. Update download offers both proxy and GitHub direct links\n4. Version list loading is async, search is debounced for smoother interaction"
+        "text": "OMC Android 1.7.69-omc.5.\n1. Download dialog adds Mods, Resource Packs, Shaders, Worlds and Modpacks\n2. Sources match FCL: Modrinth and CurseForge, switchable\n3. Mods/resource packs/shaders install directly to game folders after choosing a file; worlds extract to saves; modpacks open the built-in installer\n4. Game versions add April Fools and Old versions filters"
       }
     ],
-    "netdiskUrl": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk",
-    "url": "https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.4/OMC-Launcher-Android-1.7.69-omc4-arm64-v8a.apk"
+    "netdiskUrl": "https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk",
+    "url": "https://gh-proxy.org/https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/android-v1.7.69-omc.5/OMC-Launcher-Android-1.7.69-omc5-arm64-v8a.apk"
   }
 ]
