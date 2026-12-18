@@ -14,7 +14,7 @@ async function proxyDownload(url){
   var name = '';
   try { name = decodeURIComponent(rawName); } catch(e){ name = rawName; }
   var src = url.searchParams.get('src') || '';
-  if (!/^https:\/\/aka\.doubaocdn\.com\/s\//.test(src) || !/\.(exe|zip)$/i.test(name)) {
+  if (!/^https:\/\/aka\.doubaocdn\.com\/s\//.test(src) || !/\.(exe|zip|apk)$/i.test(name)) {
     return new Response('Bad download request', { status: 400, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
   }
   var upstream;
@@ -27,8 +27,11 @@ async function proxyDownload(url){
     return new Response('Download failed: ' + upstream.status, { status: 502 });
   }
   var headers = new Headers();
-  var isZip = /\.zip$/i.test(name);
-  headers.set('Content-Type', isZip ? 'application/zip' : 'application/octet-stream');
+  var ct = 'application/octet-stream';
+  if (/\.zip$/i.test(name)) { ct = 'application/zip'; }
+  else if (/\.exe$/i.test(name)) { ct = 'application/vnd.microsoft.portable-executable'; }
+  else if (/\.apk$/i.test(name)) { ct = 'application/vnd.android.package-archive'; }
+  headers.set('Content-Type', ct);
   var ascii = name.replace(/[^\x20-\x7E]/g, '_').replace(/"/g, '');
   headers.set('Content-Disposition', 'attachment; filename="' + ascii + '"; filename*=UTF-8\'\'' + encodeURIComponent(name));
   var len = upstream.headers.get('Content-Length') || upstream.headers.get('X-Length');
