@@ -1,4 +1,45 @@
 <section class="upd">
+    <h2>1.7.75 更新了什么<em>2026-12-18</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>新增 OMC 游戏优化引擎</b>：每次启动游戏自动生效、默认开启，
+可在「工具中心 → 帧率优化」里随时关闭；不是只给建议，而是真正在启动前和启动后自动把优化落到游戏和进程上。</span></div>
+
+      <div><i></i><span><b>自动 JVM 调优</b>：默认模板下自动注入 G1 低暂停 GC、堆预分配（-Xms 与 -Xmx 对齐）、
+关闭显式 GC、降低 RMI 周期强制 GC 等参数，按 Java 版本与分配内存自适应；同时修掉旧模板里 SurvivorRatio=32
+在部分 Java 版本（如 Java 25）导致 JVM 启动失败的问题。</span></div>
+
+      <div><i></i><span><b>自动画质性能配置</b>：按 CPU 核数、内存和屏幕刷新率分成「低配流畅 / 均衡加速 / 高配极致」三档，
+首次启动自动把粒子、云、实体阴影、垂直同步、视野距离、模拟距离、最大帧率等调整到省性能的值；
+原 options.txt 备份为 options.txt.omc-backup，手动改过的画质不会被反复覆盖，并支持一键恢复优化前画质。</span></div>
+
+      <div><i></i><span><b>游戏进程级加速（Windows）</b>：启动后自动给 Java 游戏进程设高 CPU 优先级、关闭 Windows 节能节流（EcoQoS）、
+尝试提升磁盘 I/O 优先级，8 线程以上 CPU 自动避开 CPU0 减少系统中断抖动；1.6 秒后再次巩固，避免被系统重置。</span></div>
+
+      <div><i></i><span><b>启动器省资源模式</b>：游戏运行时自动清理界面图片缓存、回收内存并释放启动器工作集，同时降低后台轮询频率
+（手机控制台状态、收件箱、好友同步、个人资料刷新、快捷键轮询），游戏退出后自动恢复；多开时只要还有一个游戏在运行就保持省资源模式。</span></div>
+
+      <div><i></i><span><b>修复安卓版打不开</b>：官网安卓 APK 下载链接现在带正确 .apk 文件名并走本站 Service Worker 下载代理，
+响应 MIME 改为 application/vnd.android.package-archive，手机浏览器保存下来就是可安装的 APK，不再被当成 zip 或无名文件；
+安卓端同时升级到 <b>1.7.69-omc.7</b>，修复游戏安装校验通过后误入失败分支、一直提示「版本名和游戏版本不能为空」的问题。</span></div>
+
+      <div><i></i><span><b>帧率优化页升级</b>：新增「启动时自动优化」总开关、「一键应用优化」按三档方案套用并自动备份、
+「恢复优化前画质」按钮，说明和结果提示同步改为 OMC 优化引擎。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>278.9 MB</b>（装完 <b>3789 个文件</b>，SHA256 <span class="tag">E575AA44…4F91</span>）、
+解压版 <b>278.8 MB</b>（3779 个文件，SHA256 <span class="tag">1074BAE1…EDD1</span>）、
+从 1.7.74 增量包 <b>27.7 MB</b>（SHA256 <span class="tag">F866631A…D151</span>）、
+从 1.7.71 / 1.7.72 / 1.7.73 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">FF3DD470…5AD0</span>）、
+安卓 APK <b>161.4 MB</b>（1.7.69-omc.7，SHA256 <span class="tag">8f466c0a…38df</span>）。
+Windows 包版本号为 <b>1.7.75</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.7</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.7.74 更新了什么<em>2026-12-18</em></h2>
 
     <div class="ulist">
