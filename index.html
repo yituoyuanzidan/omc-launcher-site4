@@ -542,7 +542,7 @@ footer{
 
 </style>
 
-<meta name="omc-update" content='{&quot;latest&quot;: &quot;1.7.75&quot;, &quot;pc_url&quot;: &quot;https://aka.doubaocdn.com/s/rrEVtXxH92&quot;, &quot;setup_url&quot;: &quot;https://aka.doubaocdn.com/s/gdvXKRxJJZ&quot;, &quot;zip_url&quot;: &quot;https://aka.doubaocdn.com/s/rrEVtXxH92&quot;, &quot;sha256&quot;: &quot;1074BAE1E2E6799AFF7AC24E17C3F64ECE7C17F4DEAC67E7180782E47880EDD1&quot;, &quot;size&quot;: 292340960, &quot;setup_sha256&quot;: &quot;E575AA4494A2CCA3B914ED1B6E9899917BCDCE88977F773700A43DABA6834F91&quot;, &quot;setup_size&quot;: 292464128, &quot;src_url&quot;: &quot;https://aka.doubaocdn.com/s/Szh42xHHN0&quot;, &quot;src_sha256&quot;: &quot;D3AC4FD18D3465DF8F1DCB4EE471A05240621A05C6D8003A6B2471DCB43EEEEB&quot;, &quot;src_size&quot;: 45372041, &quot;mobile_url&quot;: &quot;https://aka.doubaocdn.com/s/GBt46NKUiV&quot;, &quot;mobile_src_url&quot;: &quot;https://aka.doubaocdn.com/s/uXtfm1casG&quot;, &quot;notes&quot;: &quot;1.7.75 新增 OMC 游戏优化引擎：启动游戏时自动生效、默认开启，可随时在「工具中心 → 帧率优化」关闭。自动注入 G1 低暂停 GC、堆预分配、关闭显式 GC 等自适应 JVM 参数；按 CPU/内存/刷新率分低配流畅、均衡加速、高配极致三档，首次启动自动优化粒子、云、实体阴影、垂直同步、视野/模拟距离、最大帧率等画质性能项并备份原画质，手动改过不覆盖且可一键恢复；Windows 下自动给 Java 游戏进程提高 CPU 优先级、关闭节能节流、提升磁盘 I/O 优先级，8 线程以上避开 CPU0；游戏运行时启动器自动清理界面缓存、回收内存、释放工作集并降低后台轮询频率，退出后恢复。同时修复安卓版打不开：官网 APK 下载改为正确 .apk 文件名与安装包 MIME，安卓端升到 1.7.69-omc.7，修复游戏安装校验后误入失败分支导致无法安装的问题。1.7.71 / 1.7.72 / 1.7.73 / 1.7.74 均可增量升级到 1.7.75。&quot;, &quot;patches&quot;: {&quot;1.7.71&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/QVog2O740i&quot;, &quot;sha256&quot;: &quot;FF3DD4705936CBBAEBBBE10A0A0152069046C8F113998246169B6C9FD3425AD0&quot;, &quot;size&quot;: 30089038}, &quot;1.7.72&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/QVog2O740i&quot;, &quot;sha256&quot;: &quot;FF3DD4705936CBBAEBBBE10A0A0152069046C8F113998246169B6C9FD3425AD0&quot;, &quot;size&quot;: 30089038}, &quot;1.7.73&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/QVog2O740i&quot;, &quot;sha256&quot;: &quot;FF3DD4705936CBBAEBBBE10A0A0152069046C8F113998246169B6C9FD3425AD0&quot;, &quot;size&quot;: 30089038}, &quot;1.7.74&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/aS7GExgOiI&quot;, &quot;sha256&quot;: &quot;F866631A0538A1B41C48282757DB8784C40CD2874C68D8A2902FDDC6B17CD151&quot;, &quot;size&quot;: 29024408}}}'>
+<meta name="omc-update" content='{&quot;latest&quot;: &quot;1.7.76&quot;, &quot;pc_url&quot;: &quot;https://aka.doubaocdn.com/s/dTMEe4eVHU&quot;, &quot;setup_url&quot;: &quot;https://aka.doubaocdn.com/s/bk27y6yTf8&quot;, &quot;zip_url&quot;: &quot;https://aka.doubaocdn.com/s/dTMEe4eVHU&quot;, &quot;sha256&quot;: &quot;B3EBFF80C94966E1FB2BDB801D368F1B480474568955F4725E0DBAB61AB462E4&quot;, &quot;size&quot;: 292342700, &quot;setup_sha256&quot;: &quot;2D425B21EE00920BA01120AFC7CD5D8C1E7B7F7E5E0B7AD919B281D5B7748379&quot;, &quot;setup_size&quot;: 292466176, &quot;src_url&quot;: &quot;https://aka.doubaocdn.com/s/BzecKp9YfV&quot;, &quot;src_sha256&quot;: &quot;8E7F3D33B64A2ECD3610FDCA12B9304EA668CF7E59E4612CA6B87F972CAB6CC8&quot;, &quot;src_size&quot;: 45373832, &quot;mobile_url&quot;: &quot;https://aka.doubaocdn.com/s/eKmPVXK9TU&quot;, &quot;mobile_src_url&quot;: &quot;https://aka.doubaocdn.com/s/r3FE54OmNS&quot;, &quot;notes&quot;: &quot;1.7.76 继续修复并优化所有版本：桌面端游戏自动优化扩展到 Linux 与 macOS，启动时尝试提升 Java 游戏进程 nice 优先级，Linux 额外提升磁盘 I/O 优先级，权限不足自动降级不报错；启动器省资源模式全平台补齐，Linux 使用 malloc_trim、macOS 使用 malloc_zone_pressure_relief 主动归还闲置内存；低配流畅档新增 60 帧上限，自动 JVM 参数新增 G1 字符串去重（-XX:+UseStringDeduplication）。安卓端升级到 1.7.69-omc.8：WebView 被禁用、卸载或创建异常时自动回退原生主界面避免闪退，固定网页字号缩放避免系统大字体撑乱界面，权限设置页缺失与启动游戏异常不再崩溃。Windows 1.7.76 支持从 1.7.71 / 1.7.72 / 1.7.73 / 1.7.74 / 1.7.75 增量升级。&quot;, &quot;patches&quot;: {&quot;1.7.71&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/j7heN3oa9G&quot;, &quot;sha256&quot;: &quot;F4219B2CBC1BF8CF6BE140E250CB2F8572EB59991AB45D5B4EDF2B611EC99D37&quot;, &quot;size&quot;: 30090778}, &quot;1.7.72&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/j7heN3oa9G&quot;, &quot;sha256&quot;: &quot;F4219B2CBC1BF8CF6BE140E250CB2F8572EB59991AB45D5B4EDF2B611EC99D37&quot;, &quot;size&quot;: 30090778}, &quot;1.7.73&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/j7heN3oa9G&quot;, &quot;sha256&quot;: &quot;F4219B2CBC1BF8CF6BE140E250CB2F8572EB59991AB45D5B4EDF2B611EC99D37&quot;, &quot;size&quot;: 30090778}, &quot;1.7.74&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/cswIwVyLyY&quot;, &quot;sha256&quot;: &quot;CB8C00CC453A05782C16444B476501113F659D89C50893879792B2158A6322C9&quot;, &quot;size&quot;: 29011458}, &quot;1.7.75&quot;: {&quot;url&quot;: &quot;https://aka.doubaocdn.com/s/vylfRgnq79&quot;, &quot;sha256&quot;: &quot;635D33ABEDC5B3E63F82A907852709DE1CAAEDDAC9FCAF1F6097A11A40A1F683&quot;, &quot;size&quot;: 29026148}}}'>
 
 </head>
 
@@ -558,7 +558,7 @@ footer{
 
     <span>OMC LAUNCHER</span>
 
-<span>版本 <strong>1.7.75</strong></span>
+<span>版本 <strong>1.7.76</strong></span>
 
     <span class="badge">稳定正式版</span>
 
@@ -595,11 +595,11 @@ footer{
 
     <div class="primary">
 
-      <a class="btn" href="https://aka.doubaocdn.com/s/gdvXKRxJJZ" data-name="OMC启动器-安装包-1.7.75.exe">
+      <a class="btn" href="https://aka.doubaocdn.com/s/bk27y6yTf8" data-name="OMC启动器-安装包-1.7.76.exe">
 
         下载 Windows 安装包
 
-<small>exe · 278.9 MB · 1.7.75</small>
+<small>exe · 278.9 MB · 1.7.76</small>
 
       </a>
 
@@ -619,7 +619,7 @@ footer{
 
       </a>
 
-      <a class="btn ghost" href="https://aka.doubaocdn.com/s/GBt46NKUiV" data-apk-download data-name="OMC启动器-Android-1.7.69-omc.7-arm64-v8a.apk">
+      <a class="btn ghost" href="https://aka.doubaocdn.com/s/eKmPVXK9TU" data-apk-download data-name="OMC启动器-Android-1.7.69-omc.8-arm64-v8a.apk">
 
         下载安卓版
 
@@ -655,7 +655,7 @@ footer{
 
         <div class="ask">我用 Windows 电脑玩 MC</div>
 
-        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/gdvXKRxJJZ" data-name="OMC启动器-安装包-1.7.75.exe">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://aka.doubaocdn.com/s/rrEVtXxH92" data-name="OMC启动器-1.7.75.zip">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-win7-v1.7.66/OMC-Win7-x64-1.7.66.zip">老系统专用版</a>。</div>
+        <div class="ans">下 <a href="https://aka.doubaocdn.com/s/bk27y6yTf8" data-name="OMC启动器-安装包-1.7.76.exe">Windows 安装包</a>，双击就进安装界面，选位置、点「开始安装」，装完桌面就有图标；不想装就下<a href="https://aka.doubaocdn.com/s/dTMEe4eVHU" data-name="OMC启动器-1.7.76.zip">解压版 zip</a>，解压后双击 <span class="tag">OMC.exe</span>。第一次启动会自动检测 Java，没有就自己下。系统还在 Win7 / Win8 / 8.1 的，下<a href="https://github.com/yituoyuanzidan/omc-launcher-site4/releases/download/windows-win7-v1.7.66/OMC-Win7-x64-1.7.66.zip">老系统专用版</a>。</div>
 
       </div>
 
@@ -731,21 +731,21 @@ footer{
 
       <div class="card">
 
-<h3>Windows 版 <span class="wh">x64 · 278.9 MB · 1.7.75</span></h3>
+<h3>Windows 版 <span class="wh">x64 · 278.9 MB · 1.7.76</span></h3>
 
         <p>推荐下安装包：纸箱图标那个 exe，双击进安装界面，能选安装位置、要不要建桌面快捷方式和开始菜单、装完要不要立刻打开，带进度条和百分比，装完就是能用的启动器。想要免安装就下解压版 zip，解压即用。光影、存档、数据包、模组都能在里面下和装，带自动更新。需要 Windows 10 / 11（64 位）。</p>
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/gdvXKRxJJZ" data-name="OMC启动器-安装包-1.7.75.exe">下载安装包（推荐 · 高速线路）</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/bk27y6yTf8" data-name="OMC启动器-安装包-1.7.76.exe">下载安装包（推荐 · 高速线路）</a>
 
-          <a class="go" href="https://aka.doubaocdn.com/s/rrEVtXxH92" data-name="OMC启动器-1.7.75.zip">下载解压版 OMC启动器-1.7.75.zip（高速线路）</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/dTMEe4eVHU" data-name="OMC启动器-1.7.76.zip">下载解压版 OMC启动器-1.7.76.zip（高速线路）</a>
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/gdvXKRxJJZ">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/bk27y6yTf8">复制完整链接</button>
 
         </div>
 
-        <p style="font-size:12.5px;color:var(--muted)"><b>文件名就是下载后的名字</b>：安装包下下来叫 <span class="tag">OMC启动器-安装包-1.7.75.exe</span>，双击就能装，装完桌面和开始菜单里都叫「OMC 启动器」；解压版叫 <span class="tag">OMC启动器-1.7.75.zip</span>，解压后双击里面的 <span class="tag">OMC.exe</span> 即用。下载走豆包 CDN 高速直链（不再走国内很慢的 GitHub 直链），浏览器保存的文件名和上面一致，不用改名。</p>
+        <p style="font-size:12.5px;color:var(--muted)"><b>文件名就是下载后的名字</b>：安装包下下来叫 <span class="tag">OMC启动器-安装包-1.7.76.exe</span>，双击就能装，装完桌面和开始菜单里都叫「OMC 启动器」；解压版叫 <span class="tag">OMC启动器-1.7.76.zip</span>，解压后双击里面的 <span class="tag">OMC.exe</span> 即用。下载走豆包 CDN 高速直链（不再走国内很慢的 GitHub 直链），浏览器保存的文件名和上面一致，不用改名。</p>
 
         <details>
 
@@ -753,19 +753,19 @@ footer{
 
           <div class="dbody">
 
-<div class="hash">1074BAE1E2E6799AFF7AC24E17C3F64ECE7C17F4DEAC67E7180782E47880EDD1</div>
+<div class="hash">B3EBFF80C94966E1FB2BDB801D368F1B480474568955F4725E0DBAB61AB462E4</div>
 
             <div style="font-size:12.5px;color:var(--muted);margin-top:8px;font-family:Consolas,monospace">
 
-解压版 OMC启动器-1.7.75.zip（278.8 MB，3779 个文件）<br>Windows: Get-FileHash .\OMC启动器-1.7.75.zip -Algorithm SHA256
+解压版 OMC启动器-1.7.76.zip（278.8 MB，3779 个文件）<br>Windows: Get-FileHash .\OMC启动器-1.7.76.zip -Algorithm SHA256
 
             </div>
 
-            <div class="hash" style="margin-top:10px">E575AA4494A2CCA3B914ED1B6E9899917BCDCE88977F773700A43DABA6834F91</div>
+            <div class="hash" style="margin-top:10px">2D425B21EE00920BA01120AFC7CD5D8C1E7B7F7E5E0B7AD919B281D5B7748379</div>
 
             <div style="font-size:12.5px;color:var(--muted);margin-top:8px;font-family:Consolas,monospace">
 
-安装包 OMC启动器-安装包-1.7.75.exe（278.9 MB）<br>Windows: Get-FileHash .\OMC启动器-安装包-1.7.75.exe -Algorithm SHA256
+安装包 OMC启动器-安装包-1.7.76.exe（278.9 MB）<br>Windows: Get-FileHash .\OMC启动器-安装包-1.7.76.exe -Algorithm SHA256
 
             </div>
 
@@ -819,7 +819,7 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
         <h3>Linux 版 <span class="wh">x64 · 226.9 MB</span></h3>
 
-        <p>Linux 版现在是 <b>1.7.64</b>（这一轮更新了 Windows 的 1.7.75，Linux 下一轮再跟；macOS 已单独更新到 1.7.69）。1.7.64 的内容：自定义下载、今日人品、一键优化、工具页三行铺开、好友申请与黑名单、主页、个性化这些都在里面。Ubuntu / Debian / Mint 这类 64 位桌面发行版都能跑，解压后进目录运行 ./OMC，Qt 依赖已经全打进去了。包体 226.9 MB，和上一版持平，没有新增依赖。两个包都是在 Linux 机器上现打并离屏跑过 12 秒的，不是交叉编译。</p>
+        <p>Linux 版现在是 <b>1.7.64</b>（这一轮更新了 Windows 的 1.7.76，Linux 下一轮再跟；macOS 已单独更新到 1.7.69）。1.7.64 的内容：自定义下载、今日人品、一键优化、工具页三行铺开、好友申请与黑名单、主页、个性化这些都在里面。Ubuntu / Debian / Mint 这类 64 位桌面发行版都能跑，解压后进目录运行 ./OMC，Qt 依赖已经全打进去了。包体 226.9 MB，和上一版持平，没有新增依赖。两个包都是在 Linux 机器上现打并离屏跑过 12 秒的，不是交叉编译。</p>
 
         <div class="dlrow">
 
@@ -921,19 +921,19 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
       <div class="card">
 
-        <h3>安卓版 <span class="wh">APK · 161 MB · 1.7.69-omc.7</span></h3>
+        <h3>安卓版 <span class="wh">APK · 161 MB · 1.7.69-omc.8</span></h3>
 
         <p>OMC 启动器安卓端，在手机上直接启动 Minecraft Java 版，不依赖电脑。基于 FCL 1.3.4.5 修改适配：新版 OMC 图标和名字、包名 <span class="tag">com.omc.launcher</span>（可与原版 FCL 共存）、默认游戏目录 <span class="tag">/sdcard/OMC</span>；JRE、渲染器、控制器布局沿用 FCL。需要 Android 8.0+、arm64-v8a 设备。</p>
 
         <div class="dlrow">
 
-          <a class="go" href="https://aka.doubaocdn.com/s/GBt46NKUiV" data-apk-download data-name="OMC启动器-Android-1.7.69-omc.7-arm64-v8a.apk">下载安卓版 APK（高速线路）</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/eKmPVXK9TU" data-apk-download data-name="OMC启动器-Android-1.7.69-omc.8-arm64-v8a.apk">下载安卓版 APK（高速线路）</a>
 
-          <a class="go" href="https://aka.doubaocdn.com/s/GBt46NKUiV" data-name="OMC启动器-Android-1.7.69-omc.7-arm64-v8a.apk">豆包 CDN 直链</a>
+          <a class="go" href="https://aka.doubaocdn.com/s/eKmPVXK9TU" data-name="OMC启动器-Android-1.7.69-omc.8-arm64-v8a.apk">豆包 CDN 直链</a>
 
           <a class="go" href="#android">安装与迁移说明</a>
 
-          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/GBt46NKUiV">复制完整链接</button>
+          <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/eKmPVXK9TU">复制完整链接</button>
 
         </div>
 
@@ -999,11 +999,11 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
     <div class="dlrow" style="margin-top:16px">
 
-      <a class="go" href="https://aka.doubaocdn.com/s/GBt46NKUiV" data-apk-download data-name="OMC启动器-Android-1.7.69-omc.7-arm64-v8a.apk">下载 OMC启动器-Android-1.7.69-omc.7（高速线路）</a>
+      <a class="go" href="https://aka.doubaocdn.com/s/eKmPVXK9TU" data-apk-download data-name="OMC启动器-Android-1.7.69-omc.8-arm64-v8a.apk">下载 OMC启动器-Android-1.7.69-omc.8（高速线路）</a>
 
-      <a class="go" href="https://aka.doubaocdn.com/s/GBt46NKUiV" data-name="OMC启动器-Android-1.7.69-omc.7-arm64-v8a.apk">豆包 CDN 直链</a>
+      <a class="go" href="https://aka.doubaocdn.com/s/eKmPVXK9TU" data-name="OMC启动器-Android-1.7.69-omc.8-arm64-v8a.apk">豆包 CDN 直链</a>
 
-      <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/GBt46NKUiV">复制 APK 链接</button>
+      <button class="copy" type="button" data-copy="https://aka.doubaocdn.com/s/eKmPVXK9TU">复制 APK 链接</button>
 
     </div>
 
@@ -1073,40 +1073,34 @@ Windows: Get-FileHash .\OMC-Win7-x64-1.7.66.zip -Algorithm SHA256
 
 
 <section class="upd">
-    <h2>1.7.75 更新了什么<em>2026-12-18</em></h2>
+    <h2>1.7.76 更新了什么<em>2026-12-18</em></h2>
 
     <div class="ulist">
 
-      <div><i></i><span><b>新增 OMC 游戏优化引擎</b>：每次启动游戏自动生效、默认开启，
-可在「工具中心 → 帧率优化」里随时关闭；不是只给建议，而是真正在启动前和启动后自动把优化落到游戏和进程上。</span></div>
+      <div><i></i><span><b>游戏自动优化补齐 Linux 与 macOS</b>：启动 Minecraft 时除 Windows 的高优先级、
+关闭 EcoQoS 节能节流与避开 CPU0 外，Linux 和 macOS 也会尝试提升 Java 游戏进程的 nice 优先级，Linux 额外尝试提升磁盘 I/O 优先级；
+系统权限不足时自动优雅降级，不会报错或影响启动。</span></div>
 
-      <div><i></i><span><b>自动 JVM 调优</b>：默认模板下自动注入 G1 低暂停 GC、堆预分配（-Xms 与 -Xmx 对齐）、
-关闭显式 GC、降低 RMI 周期强制 GC 等参数，按 Java 版本与分配内存自适应；同时修掉旧模板里 SurvivorRatio=32
-在部分 Java 版本（如 Java 25）导致 JVM 启动失败的问题。</span></div>
+      <div><i></i><span><b>启动器省资源模式全平台补齐</b>：游戏运行时继续清理界面缓存并回收内存，
+Linux 额外调用 malloc_trim、macOS 调用 malloc_zone_pressure_relief 把启动器闲置内存主动还给系统；
+后台轮询降频、游戏退出后自动恢复以及多开时的判断保持不变。</span></div>
 
-      <div><i></i><span><b>自动画质性能配置</b>：按 CPU 核数、内存和屏幕刷新率分成「低配流畅 / 均衡加速 / 高配极致」三档，
-首次启动自动把粒子、云、实体阴影、垂直同步、视野距离、模拟距离、最大帧率等调整到省性能的值；
-原 options.txt 备份为 options.txt.omc-backup，手动改过的画质不会被反复覆盖，并支持一键恢复优化前画质。</span></div>
+      <div><i></i><span><b>低配流畅档新增 60 帧上限</b>：低配电脑即使显示器是 120Hz / 144Hz，也会把最大帧率限制到 60，
+减少 GPU / CPU 满载卡顿；均衡加速与高配极致档仍按屏幕刷新率设置。</span></div>
 
-      <div><i></i><span><b>游戏进程级加速（Windows）</b>：启动后自动给 Java 游戏进程设高 CPU 优先级、关闭 Windows 节能节流（EcoQoS）、
-尝试提升磁盘 I/O 优先级，8 线程以上 CPU 自动避开 CPU0 减少系统中断抖动；1.6 秒后再次巩固，避免被系统重置。</span></div>
+      <div><i></i><span><b>JVM 调优再加一项</b>：自动 JVM 参数新增 G1 字符串去重（-XX:+UseStringDeduplication），
+模组装得多时进一步降低堆内存占用。</span></div>
 
-      <div><i></i><span><b>启动器省资源模式</b>：游戏运行时自动清理界面图片缓存、回收内存并释放启动器工作集，同时降低后台轮询频率
-（手机控制台状态、收件箱、好友同步、个人资料刷新、快捷键轮询），游戏退出后自动恢复；多开时只要还有一个游戏在运行就保持省资源模式。</span></div>
+      <div><i></i><span><b>安卓端升级到 1.7.69-omc.8</b>：OMC 网页主界面遇到系统 WebView 被禁用、卸载或创建异常时，
+自动回退到原生主界面，不再闪退；固定网页字号缩放，避免系统大字体把界面撑乱；权限设置页缺失或启动游戏异常时给出提示，不再直接崩溃。</span></div>
 
-      <div><i></i><span><b>修复安卓版打不开</b>：官网安卓 APK 下载链接现在带正确 .apk 文件名并走本站 Service Worker 下载代理，
-响应 MIME 改为 application/vnd.android.package-archive，手机浏览器保存下来就是可安装的 APK，不再被当成 zip 或无名文件；
-安卓端同时升级到 <b>1.7.69-omc.7</b>，修复游戏安装校验通过后误入失败分支、一直提示「版本名和游戏版本不能为空」的问题。</span></div>
-
-      <div><i></i><span><b>帧率优化页升级</b>：新增「启动时自动优化」总开关、「一键应用优化」按三档方案套用并自动备份、
-「恢复优化前画质」按钮，说明和结果提示同步改为 OMC 优化引擎。</span></div>
-
-      <div><i></i><span><b>这次的包</b>：安装包 <b>278.9 MB</b>（装完 <b>3789 个文件</b>，SHA256 <span class="tag">E575AA44…4F91</span>）、
-解压版 <b>278.8 MB</b>（3779 个文件，SHA256 <span class="tag">1074BAE1…EDD1</span>）、
-从 1.7.74 增量包 <b>27.7 MB</b>（SHA256 <span class="tag">F866631A…D151</span>）、
-从 1.7.71 / 1.7.72 / 1.7.73 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">FF3DD470…5AD0</span>）、
-安卓 APK <b>161.4 MB</b>（1.7.69-omc.7，SHA256 <span class="tag">8f466c0a…38df</span>）。
-Windows 包版本号为 <b>1.7.75</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.7</b>。
+      <div><i></i><span><b>这次的包</b>：安装包 <b>278.9 MB</b>（SHA256 <span class="tag">2D425B21…8379</span>）、
+解压版 <b>278.8 MB</b>（3779 个文件，SHA256 <span class="tag">B3EBFF80…62E4</span>）、
+从 1.7.75 增量包 <b>27.7 MB</b>（SHA256 <span class="tag">635D33AB…F683</span>）、
+从 1.7.74 增量包 <b>27.7 MB</b>（SHA256 <span class="tag">CB8C00CC…22C9</span>）、
+从 1.7.71 / 1.7.72 / 1.7.73 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">F4219B2C…9D37</span>）、
+安卓 APK <b>161.4 MB</b>（1.7.69-omc.8，SHA256 <span class="tag">7128fdfa…5d66</span>）。
+Windows 包版本号为 <b>1.7.76</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
 Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
 
     </div>
@@ -1263,7 +1257,7 @@ Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
 
   <footer>
 
-<span>OMC LAUNCHER 1.7.75</span>
+<span>OMC LAUNCHER 1.7.76</span>
 
     <span>Windows 10/11 x64 · 另有 Win7/8/8.1 老系统版</span>
 
@@ -1476,7 +1470,7 @@ Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
 /* ===== 电脑版下载：浏览器原生下载 + 正确文件名 ===== */
 (function(){
   if ('serviceWorker' in navigator) {
-    try { navigator.serviceWorker.register('sw.js?v=175', { scope: './' }).catch(function(){}); } catch(e){}
+    try { navigator.serviceWorker.register('sw.js?v=176', { scope: './' }).catch(function(){}); } catch(e){}
   }
   function proxyHref(src, name) {
     return 'dl/' + encodeURIComponent(name) + '?src=' + encodeURIComponent(src);
@@ -1532,7 +1526,7 @@ Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
     if (loading) { return; }
     loading = true;
     btn.textContent = '加载中…';
-    fetch('update-history.html?v=175', { cache: 'force-cache' })
+    fetch('update-history.html?v=176', { cache: 'force-cache' })
       .then(function(r){ if (!r.ok) { throw new Error('HTTP ' + r.status); } return r.text(); })
       .then(function(html){
         var root = document.getElementById('oldUpdates');
@@ -1548,7 +1542,7 @@ Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
 /* ===== 下载点击统计（只记平台和版本，不影响下载，也不记 IP） ===== */
 (function(){
   var U = 'https://ntfy.sh/omc-stat-7k2p9m4v-dl';
-var V = '1.7.75';
+var V = '1.7.76';
   var MAP = {
     'aka.doubaocdn.com/s/W9lKSks8Uj': 'win',
     'aka.doubaocdn.com/s/uFc82a9377': 'setup',
