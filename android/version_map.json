@@ -1,20 +1,20 @@
 [
   {
     "type": "release",
-    "versionCode": 1706907,
-    "versionName": "1.7.69-omc.7",
+    "versionCode": 1706908,
+    "versionName": "1.7.69-omc.8",
     "date": "2026.12.18",
     "description": [
       {
         "lang": "zh_CN",
-        "text": "OMC 安卓端 1.7.69-omc.7。\n1. 修复游戏安装校验后直接落到失败分支、导致一直提示「版本名和游戏版本不能为空」的问题\n2. 官网 APK 下载链接改为正确 .apk 文件名与安装包 MIME，下载后可直接点开安装\n3. 保留新版 OMC 像素 Logo 与 FCL 游戏启动核心"
+        "text": "OMC 安卓端 1.7.69-omc.8。\n1. WebView 被禁用、卸载或创建异常时自动回退到原生主界面，避免启动闪退\n2. 固定网页字号缩放，避免系统大字体撑乱界面\n3. 权限设置页缺失、启动游戏异常时给出提示而不是直接崩溃\n4. 保留 omc.7 的游戏安装修复与新版 Logo"
       },
       {
         "lang": "en",
-        "text": "OMC Android 1.7.69-omc.7.\n1. Fixed game install validation always falling into the failure branch\n2. Website APK download now uses proper .apk filename and package MIME\n3. Keeps the new OMC pixel logo and FCL game launch core"
+        "text": "OMC Android 1.7.69-omc.8.\n1. Falls back to the native main screen when WebView is disabled or fails\n2. Fixed text zoom so large system fonts do not break the layout\n3. Safer permission and game launch error handling\n4. Keeps the omc.7 install fix and the new OMC logo"
       }
     ],
-    "netdiskUrl": "https://aka.doubaocdn.com/s/GBt46NKUiV",
-    "url": "https://aka.doubaocdn.com/s/GBt46NKUiV"
+    "netdiskUrl": "https://aka.doubaocdn.com/s/eKmPVXK9TU",
+    "url": "https://aka.doubaocdn.com/s/eKmPVXK9TU"
   }
 ]
