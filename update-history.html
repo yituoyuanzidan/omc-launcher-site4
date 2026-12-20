@@ -1,4 +1,39 @@
 <section class="upd">
+    <h2>1.7.76 更新了什么<em>2026-12-18</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>游戏自动优化补齐 Linux 与 macOS</b>：启动 Minecraft 时除 Windows 的高优先级、
+关闭 EcoQoS 节能节流与避开 CPU0 外，Linux 和 macOS 也会尝试提升 Java 游戏进程的 nice 优先级，Linux 额外尝试提升磁盘 I/O 优先级；
+系统权限不足时自动优雅降级，不会报错或影响启动。</span></div>
+
+      <div><i></i><span><b>启动器省资源模式全平台补齐</b>：游戏运行时继续清理界面缓存并回收内存，
+Linux 额外调用 malloc_trim、macOS 调用 malloc_zone_pressure_relief 把启动器闲置内存主动还给系统；
+后台轮询降频、游戏退出后自动恢复以及多开时的判断保持不变。</span></div>
+
+      <div><i></i><span><b>低配流畅档新增 60 帧上限</b>：低配电脑即使显示器是 120Hz / 144Hz，也会把最大帧率限制到 60，
+减少 GPU / CPU 满载卡顿；均衡加速与高配极致档仍按屏幕刷新率设置。</span></div>
+
+      <div><i></i><span><b>JVM 调优再加一项</b>：自动 JVM 参数新增 G1 字符串去重（-XX:+UseStringDeduplication），
+模组装得多时进一步降低堆内存占用。</span></div>
+
+      <div><i></i><span><b>安卓端升级到 1.7.69-omc.8</b>：OMC 网页主界面遇到系统 WebView 被禁用、卸载或创建异常时，
+自动回退到原生主界面，不再闪退；固定网页字号缩放，避免系统大字体把界面撑乱；权限设置页缺失或启动游戏异常时给出提示，不再直接崩溃。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>278.9 MB</b>（SHA256 <span class="tag">2D425B21…8379</span>）、
+解压版 <b>278.8 MB</b>（3779 个文件，SHA256 <span class="tag">B3EBFF80…62E4</span>）、
+从 1.7.75 增量包 <b>27.7 MB</b>（SHA256 <span class="tag">635D33AB…F683</span>）、
+从 1.7.74 增量包 <b>27.7 MB</b>（SHA256 <span class="tag">CB8C00CC…22C9</span>）、
+从 1.7.71 / 1.7.72 / 1.7.73 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">F4219B2C…9D37</span>）、
+安卓 APK <b>161.4 MB</b>（1.7.69-omc.8，SHA256 <span class="tag">7128fdfa…5d66</span>）。
+Windows 包版本号为 <b>1.7.76</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.7.75 更新了什么<em>2026-12-18</em></h2>
 
     <div class="ulist">
