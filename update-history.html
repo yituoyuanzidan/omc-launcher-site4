@@ -1,4 +1,36 @@
 <section class="upd">
+    <h2>1.7.83 更新了什么<em>2026-12-20</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>修复正版登录重启变离线</b>：选择正版登录并登录成功后，重新打开 OMC
+不会再被自动登录的本地账号覆盖回离线登录；在账号页绑定正版 / 第三方账号时也会同步保存登录模式。</span></div>
+
+      <div><i></i><span><b>优化和修复所有下载</b>：多线程分块下载会校验服务器返回的 Content-Range，
+某个分块失败立即停止其它分块，不再白等；4MB 以上文件自动启用 16 连接加速；
+修复 HTTP 301/302 跳转时读取资源失败；下载连接统一超时与 identity 编码；慢速下载随时可以取消。</span></div>
+
+      <div><i></i><span><b>并发与残留清理</b>：原版依赖库 / 加载器多文件并发不再各自再开分块连接，
+避免连接风暴；Forge / NeoForge / Fabric 安装器临时文件带进程与线程号，多开安装不互相覆盖并在结束后清理；
+整合包并发提升到 12 并支持取消；Java 下载坏节点更快切换；修复整合包原版检查异常被误判成已完整。</span></div>
+
+      <div><i></i><span><b>安装包体验</b>：安装包安装成功后自动删除自己（界面安装和静默安装都会处理）；
+在启动器的更新弹窗里点手动下载完整安装包，会由 OMC 自己下载（进度条、速度、随时取消），
+下载并 SHA256 校验完成后自动打开安装程序。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>283.8 MB</b>（SHA256 <span class="tag">B9AA907F…580A</span>）、
+解压版 <b>283.7 MB</b>（3806 个文件，SHA256 <span class="tag">01C799F4…EF23</span>）、
+从 1.7.83 增量包 <b>28.6 MB</b>（SHA256 <span class="tag">37BAF2FC…7A61</span>）、
+从 1.7.71–1.7.81 增量包 <b>33.6 MB</b>（SHA256 <span class="tag">2307E8AF…3825</span>）、
+源码包 <b>43.4 MB</b>（SHA256 <span class="tag">12F3A444…A375</span>）。
+Windows 包版本号为 <b>1.7.83</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.7.82 更新了什么<em>2026-12-20</em></h2>
 
     <div class="ulist">
