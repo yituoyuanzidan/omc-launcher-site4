@@ -1,4 +1,37 @@
 <section class="upd">
+    <h2>1.7.93 更新了什么<em>2026-12-21</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>每个版本的模组彻底隔离</b>：首次使用版本时在 versions/<版本> 下建立独立 mods；根目录里与当前加载器/MC 版本匹配的旧模组自动迁移（硬链接优先），存档、资源包、光影、截图等共享目录用目录联接继续共享；不同版本的 config 与 options.txt 各自独立，互不覆盖；删除或克隆版本时安全摘除联接，不误删共享存档。</span></div>
+
+      <div><i></i><span><b>下载版本支持一并安装 Fabric API</b>：「模组与资源 → 下载版本」选择 Fabric 时新增「一并安装 Fabric API」勾选框，默认勾选；装完 Fabric 自动把对应版本的 Fabric API 装进该版本独立 mods。已安装的版本可点「重命名版本」，版本目录、json 与启动页列表同步更新。</span></div>
+
+      <div><i></i><span><b>全新全局下载中心</b>：模组、资源包、光影、存档、整合包、指定版本文件、版本安装、Fabric API 等所有资源下载统一在底部同一个位置、同一种进度条样式显示；每个任务都有独立进度、速度和取消按钮，多个资源可以同时下载、互不影响；下载完成或失败都有浮层和托盘提示。</span></div>
+
+      <div><i></i><span><b>关闭窗口后台继续下载</b>：关闭 OMC 窗口时如果还有下载任务，窗口自动缩到托盘，下载在后台继续；全部结束后用托盘气泡提醒。只有右键托盘「退出」才会真正结束程序。</span></div>
+
+      <div><i></i><span><b>所有 OMC 数据统一收进 OMC 文件夹</b>：配置、账号、皮肤库、缓存、日志、下载文件、录屏、整合包导出、账号备份、3D 皮肤预览等全部放入 OMC 程序目录下的 data 文件夹；首次启动自动从旧的用户目录和 D:\OMCData 迁移数据，不再往桌面或用户目录散落。</span></div>
+
+      <div><i></i><span><b>修复删除版本残留与下载页刷新</b>：在主界面删除版本后，「下载版本」页不再残留显示「已安装」，每次切回该页都会按磁盘真实版本刷新状态。</span></div>
+
+      <div><i></i><span><b>下载流程与界面优化</b>：移除模组、资源包、光影、存档、整合包等下载的单任务互斥限制和模态弹窗，全部改用全局下载中心并发处理，界面不再卡住；下载版本页底部进度条统一收进下载中心。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>308.6 MB</b>（SHA256 <span class="tag">13489B1A…01AAFA</span>）、
+解压版 <b>308.5 MB</b>（3882 个文件，SHA256 <span class="tag">9B5CB27C…AEC9C3</span>）、
+从 1.7.92 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">E53AA2D0…8FAAD6</span>）、
+从 1.7.91 / 1.7.90 增量包 <b>51.8 MB</b>（SHA256 <span class="tag">FE10D40A…03BE9B</span>）、
+从 1.7.86 增量包 <b>52.5 MB</b>（SHA256 <span class="tag">FD6862B3…97D512</span>）、
+从 1.7.71–1.7.85 增量包 <b>58.4 MB</b>（SHA256 <span class="tag">B6E962DF…4D7EEE</span>）、
+源码包 <b>67.1 MB</b>（SHA256 <span class="tag">2A30679A…57AF16</span>）。
+Windows 包版本号为 <b>1.7.93</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.7.91 更新了什么<em>2026-12-21</em></h2>
 
     <div class="ulist">
