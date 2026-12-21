@@ -1,4 +1,31 @@
 <section class="upd">
+    <h2>1.7.94 更新了什么<em>2026-12-21</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>版本文件缺失自动补齐</b>：启动前自动检查版本 JSON、主程序 jar、依赖库、natives、资源索引与资源对象，发现缺失或损坏时在后台自动下载补齐并继续启动；补齐任务进入全局下载中心，有进度、速度和取消按钮，不会阻塞其他下载或界面操作。</span></div>
+
+      <div><i></i><span><b>支持加载器与继承链</b>：自动补齐会沿 inheritsFrom 把加载器版本和它继承的父版本一起检查；Forge / NeoForge / Fabric / Quilt 的依赖按各自 Maven 地址补全；版本 JSON 丢失或损坏时可按官方版本号自动重新取回；单独缺失的 natives 文件也会自动重新解压。</span></div>
+
+      <div><i></i><span><b>启动页不再拦截缺失版本</b>：缺少文件的本地版本不再禁用「启动游戏」，改为提示「该版本缺少部分文件，启动时会自动补齐」，点击后自动补齐再继续启动，不再弹窗要求去下载版本页重装。</span></div>
+
+      <div><i></i><span><b>完整性校验统一使用自动补齐</b>：手动点击完整性校验发现缺失时，确认后改用同一套自动补齐流程，直接在下载中心显示进度。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>308.6 MB</b>（SHA256 <span class="tag">616198C5…1299F3</span>）、
+解压版 <b>308.5 MB</b>（3882 个文件，SHA256 <span class="tag">955149A8…7ACA02</span>）、
+从 1.7.93 / 1.7.92 / 1.7.91 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">BCB9DF92…E8C716</span>）、
+从 1.7.90 增量包 <b>51.8 MB</b>（SHA256 <span class="tag">B3E701A0…535AFD</span>）、
+从 1.7.86 增量包 <b>52.5 MB</b>（SHA256 <span class="tag">9CBDEB5D…2ADEF2</span>）、
+从 1.7.71–1.7.85 增量包 <b>58.4 MB</b>（SHA256 <span class="tag">38B4D447…08DDDA</span>）、
+源码包 <b>67.1 MB</b>（SHA256 <span class="tag">C5620D95…9DD38A</span>）。
+Windows 包版本号为 <b>1.7.94</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.7.93 更新了什么<em>2026-12-21</em></h2>
 
     <div class="ulist">
