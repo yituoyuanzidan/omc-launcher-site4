@@ -1,4 +1,29 @@
 <section class="upd">
+    <h2>1.7.97 更新了什么<em>2026-12-22</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>修复补齐进度条异常</b>：单文件重试、断线重连或网络波动时进度不再回跳；未知大小文件改用稳定的文件权重进度；总进度不会中途变化，速度改为平滑计算，结束时准确走到 100%。下载中心减少重复重绘和重复文字刷新，进度文字统一由补齐线程输出，不再闪烁。</span></div>
+
+      <div><i></i><span><b>提速所有下载与自动补齐</b>：下载与补齐并发提升到 32 路；8MB–24MB 文件启用 8 路分块，24MB 以上启用 16 路分块；分块下载支持镜像与官方多候选重试，单次读取块增大到 512KB，大文件与连续下载更快更稳。</span></div>
+
+      <div><i></i><span><b>提速检查、加载与流畅度</b>：补齐前的本地文件校验改为 8 线程并发，减少大量资源检查等待；版本加载器识别结果按文件状态缓存，减少重复读取；下载中心进度更新去重，界面更跟手。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>308.6 MB</b>（SHA256 <span class="tag">CC3A4EFA…CA4FFA</span>）、
+解压版 <b>308.5 MB</b>（3882 个文件，SHA256 <span class="tag">0270DD3A…F18177</span>）、
+从 1.7.96–1.7.91 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">E6A07CFF…ED6853</span>）、
+从 1.7.90 增量包 <b>51.8 MB</b>（SHA256 <span class="tag">38D97FC7…6CB9DC</span>）、
+从 1.7.86 增量包 <b>52.5 MB</b>（SHA256 <span class="tag">618EBA4D…091D75</span>）、
+从 1.7.71–1.7.85 增量包 <b>58.4 MB</b>（SHA256 <span class="tag">5D92D01D…38D56A</span>）、
+源码包 <b>67.1 MB</b>（SHA256 <span class="tag">8EBB42CA…474CA0</span>）。
+Windows 包版本号为 <b>1.7.97</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.7.96 更新了什么<em>2026-12-22</em></h2>
 
     <div class="ulist">
