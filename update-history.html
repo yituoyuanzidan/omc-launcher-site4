@@ -1,4 +1,56 @@
 <section class="upd">
+    <h2>1.8.0 更新了什么<em>2026-12-22</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>3D 模型联机可见</b>：使用 Better Player Model 3D 皮肤的版本开放 OMC 房间时，服务端自动安装 Fabric + Better Player Model，并把房主自定义模型同步到服务端；好友用 OMC 加入房间时，原版自动走隐藏 Fabric，Fabric/Quilt 自动补齐 Better Player Model 与 Fabric API，进房即可互相看见 3D 模型。Forge/NeoForge 的 YSM 模型暂不自动同步。</span></div>
+
+      <div><i></i><span><b>修复启动后游戏 UI 太小</b>：启动时自动读取屏幕分辨率与 options.txt：未设置窗口尺寸时按屏幕可用区给游戏合适的大窗口（2560×1440 屏幕默认 1920×1080，不再使用 854×480 小窗口）；全屏或自定义分辨率下界面缩放明显偏小时自动调大一档，正常设置不改动。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>308.6 MB</b>（SHA256 <span class="tag">FE9626BE…845BC1</span>）、
+解压版 <b>308.5 MB</b>（3882 个文件，SHA256 <span class="tag">A537C13C…9D0D0F</span>）、
+从 1.7.99–1.7.91 增量包 <b>28.8 MB</b>（SHA256 <span class="tag">61CB8427…C1AF76</span>）、
+从 1.7.90 增量包 <b>51.9 MB</b>（SHA256 <span class="tag">96D30B4F…D49B41</span>）、
+从 1.7.86 增量包 <b>52.5 MB</b>（SHA256 <span class="tag">A21A80DD…CF28C8</span>）、
+从 1.7.71–1.7.85 增量包 <b>58.4 MB</b>（SHA256 <span class="tag">2B11A78C…E42334</span>）、
+源码包 <b>67.2 MB</b>（SHA256 <span class="tag">81A7F3C0…4DC201</span>）。
+Windows 包版本号为 <b>1.8.0</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
+    <h2>1.7.99 更新了什么<em>2026-12-22</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>修复取消下载卡死/闪退</b>：取消时不再在界面线程里关闭下载响应和 SSL 连接，改为只对 socket 做线程安全的 shutdown，并异步执行；取消立即生效，多开/多线程下载不会再因取消卡死或崩溃。</span></div>
+
+      <div><i></i><span><b>修复版本下载卡住与提速</b>：分块下载改为分块级换源重试并保留已完成分块，某一块在 CDN 节点卡住时只重下这一块，不再整包重下；单块超时缩短到 15 秒，快速切换镜像/官方源；兼容节点、大文件下载更快更稳。</span></div>
+
+      <div><i></i><span><b>修复删除版本后仍自动补齐</b>：删除版本前先停止该版本的自动补齐任务并等待结束；自动补齐前确认版本目录存在且未在运行；下载中途用安装标记隐藏未完成版本，取消后不会残留成已安装版本。</span></div>
+
+      <div><i></i><span><b>修复补齐资源异常</b>：校验资源索引文件哈希，损坏索引会重新获取；修正 natives 解压计数；补齐检查、文件校验和下载都可以随时取消；失败时有明确提示。</span></div>
+
+      <div><i></i><span><b>提醒弹窗更明亮、删除更安全</b>：所有提醒/确认弹窗（删除版本确认、警告提示）改为明亮白色卡片样式，文字和按钮更清晰；删除版本先统一改名再清理，文件被占用时完整回滚，不再把版本删残。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>308.6 MB</b>（SHA256 <span class="tag">95B8CB3D…42645B</span>）、
+解压版 <b>308.5 MB</b>（3882 个文件，SHA256 <span class="tag">5B794CEB…4813B3</span>）、
+从 1.7.98–1.7.91 增量包 <b>28.7 MB</b>（SHA256 <span class="tag">96574170…1A48D2</span>）、
+从 1.7.90 增量包 <b>51.9 MB</b>（SHA256 <span class="tag">9C16D17E…F20AE4</span>）、
+从 1.7.86 增量包 <b>52.5 MB</b>（SHA256 <span class="tag">BCACF7AB…782E82</span>）、
+从 1.7.71–1.7.85 增量包 <b>58.4 MB</b>（SHA256 <span class="tag">CF9F7E4F…9096EA</span>）、
+源码包 <b>67.1 MB</b>（SHA256 <span class="tag">27ECC6A6…C118B2</span>）。
+Windows 包版本号为 <b>1.7.99</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.8</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.7.97 更新了什么<em>2026-12-22</em></h2>
 
     <div class="ulist">
