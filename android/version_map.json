@@ -1,0 +1,20 @@
+[
+  {
+    "type": "release",
+    "versionCode": 1706909,
+    "versionName": "1.7.69-omc.9",
+    "date": "2026.12.23",
+    "description": [
+      {
+        "lang": "zh_CN",
+        "text": "OMC 安卓端 1.7.69-omc.9。\n1. 换成与桌面端 1.8.3 一致的简洁主题，去掉紫色光晕、网格与重阴影\n2. 支持平板 / 折叠屏 / 分屏小窗多窗口\n3. 兼容 Android 15 / 16 返回键与鸿蒙 2–4\n4. 保留 omc.8 的 WebView 回退、字号固定和 omc.7 的游戏安装修复"
+      },
+      {
+        "lang": "en",
+        "text": "OMC Android 1.7.69-omc.9.\n1. Clean flat theme matching desktop 1.8.3\n2. Multi-window support for tablets and foldables\n3. Android 15/16 back-gesture and HarmonyOS 2-4 compatibility\n4. Keeps the omc.8 WebView fallback and omc.7 install fix"
+      }
+    ],
+    "netdiskUrl": "https://aka.doubaocdn.com/s/C6DOvK3V1v",
+    "url": "https://aka.doubaocdn.com/s/C6DOvK3V1v"
+  }
+]
