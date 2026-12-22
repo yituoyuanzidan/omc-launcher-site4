@@ -1,4 +1,29 @@
 <section class="upd">
+    <h2>1.8.3 更新了什么<em>2026-12-23</em></h2>
+
+    <div class="ulist">
+
+      <div><i></i><span><b>所有界面简洁化</b>：全局样式统一成干净的扁平风格：卡片、输入框、按钮、标签页、表格、进度条和滚动条统一圆角和细边框；选中状态只用柔和主色底，去掉多余的渐变、色带和左侧竖条；启动进度小窗也换成更清爽的圆角卡片。</span></div>
+
+      <div><i></i><span><b>优化内存占用</b>：除启动、设置、模组、音乐迷你条外的页面改为第一次打开时才创建，不再启动时后台把十几个页面全部建出来；切换页面后自动回收隐藏页的封面 / 图标缓存与垃圾对象，窗口最小化时把闲置内存还给系统；收紧图片缓存与单张图片解码上限。</span></div>
+
+      <div><i></i><span><b>电脑系统适配补齐</b>：修复 Linux ARM64 因 CPU 指令集误判被拦截的问题；新增 Linux 发行版识别、glibc 版本检测（低于 2.28 明确提示）、Alpine musl 不兼容说明与 macOS 11 最低版本提示；Windows ARM64 自动使用 x64 Java 与 x64 游戏库兼容模式；源码新增全平台 GitHub Actions 工作流，一键构建 Windows x64 / ARM64、Linux x64 / ARM64、macOS Intel / Apple 芯片。</span></div>
+
+      <div><i></i><span><b>手机端与新系统适配</b>：安卓端更新到 <b>1.7.69-omc.9</b>：换成和桌面端一致的简洁主题，支持平板 / 折叠屏 / 分屏多窗口，兼容 Android 15 / 16 的返回键与鸿蒙 2–4；官网支持添加到主屏幕（PWA），iPhone / iPad / 鸿蒙 NEXT 等装不了 APK 的设备也能把官网当应用打开，页面缓存后二次打开更快。</span></div>
+
+      <div><i></i><span><b>这次的包</b>：安装包 <b>308.6 MB</b>（SHA256 <span class="tag">28ECED4A…9680F9</span>）、
+解压版 <b>308.5 MB</b>（3882 个文件，SHA256 <span class="tag">0F0152C3…6C29E5</span>）、
+从 1.8.2 增量包 <b>28.8 MB</b>（SHA256 <span class="tag">94DCFF7B…1290D8</span>）、
+从 1.8.1 增量包 <b>28.8 MB</b>（SHA256 <span class="tag">94DCFF7B…1290D8</span>）、
+源码包 <b>67.4 MB</b>（SHA256 <span class="tag">2ACEE277…001CEC</span>）。
+Windows 包版本号为 <b>1.8.3</b>；<b>Win7 还是 1.7.66</b>，<b>Linux 还是 1.7.64</b>，<b>macOS 还是 1.7.69</b>，<b>安卓是 1.7.69-omc.9</b>。
+Windows 与安卓下载继续走豆包 CDN 高速直链。</span></div>
+
+    </div>
+
+  </section>
+
+<section class="upd">
     <h2>1.8.1 更新了什么<em>2026-12-22</em></h2>
 
     <div class="ulist">
