@@ -1,7 +1,7 @@
 /* OMC 官网 Service Worker：
    1) /dl/ 下载代理：浏览器原生下载、正确文件名与 MIME
    2) 页面壳缓存：首页/历史页/图标离线可用，再次打开秒开（1.8.3 手机端 PWA 适配） */
-var SHELL = 'omc-shell-183';
+var SHELL = 'omc-shell-188';
 var SHELL_FILES = ['./', './index.html', './update-history.html', './manifest.webmanifest',
                    './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
