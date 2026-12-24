@@ -1,53 +1,68 @@
 {
-  "latest": "1.8.8",
-  "pc_url": "https://aka.doubaocdn.com/s/wUXeBYc0QV",
-  "setup_url": "https://aka.doubaocdn.com/s/U187IIDnEu",
-  "zip_url": "https://aka.doubaocdn.com/s/wUXeBYc0QV",
-  "sha256": "848DC2B005B176111DED817C5AE7000A49AC683E562518D61D33C014EBD94177",
-  "size": 325799695,
-  "setup_sha256": "DAF7EF25D7949E4F009A1E1CE7E2332DAE0D3C06943DA756C2413E53E9477B04",
-  "setup_size": 325924352,
-  "src_url": "https://aka.doubaocdn.com/s/IPZwvcxYel",
-  "src_sha256": "47315E17B0C4F75824075CE0B53114144B2D1E2326C3BB79141D52A8E0E5F14D",
-  "src_size": 70700638,
+  "latest": "1.9.1",
+  "pc_url": "https://aka.doubaocdn.com/s/sclqZEP6fs",
+  "setup_url": "https://aka.doubaocdn.com/s/ApLsSSc5Im",
+  "zip_url": "https://aka.doubaocdn.com/s/sclqZEP6fs",
+  "sha256": "576385CBFD459233B4E6F6973923ECA981E5D1F3E32AA9316263C264A02B283E",
+  "size": 325789140,
+  "setup_sha256": "F6BE09AA5D9417E1175F6883588B3229094826E6164BA00BFD7398F388348FEB",
+  "setup_size": 325914112,
+  "src_url": "https://aka.doubaocdn.com/s/UgVUWbZ6Fr",
+  "src_sha256": "445DEDA67DF68393BB165D5E15F91A87E47280B2881AB9CA742BDCE8C47826AD",
+  "src_size": 70997757,
   "mobile_url": "https://aka.doubaocdn.com/s/C6DOvK3V1v",
   "mobile_src_url": "https://aka.doubaocdn.com/s/IlsddQFIIN",
-  "notes": "1.8.8：界面操作和弹窗动效向 PCL 看齐——所有按钮鼠标移上去平滑变亮、按下去回弹，左侧导航、分类筛选和主按钮在浅色 / 樱花 / 天空主题下都有清晰反馈，键盘空格 / 回车也有按压反馈；切换页面改为横向滑入 + 淡入（后退反向滑入），启动打开主界面首个页面同步滑出，启动游戏时弹出的进度小窗也从下方轻微上滑并淡入出现；检查更新更稳：官网（GitHub Pages）打不开或连接很慢时，自动改用备用镜像线路（jsDelivr 两个节点 + GitHub 原始地址）读取更新清单；顺带修复切换页面后左侧导航高亮对不上、皮肤页首次打开重复刷新等问题。Windows 支持从 1.8.1–1.8.4、1.8.5–1.8.7 增量升级。",
+  "notes": "1.9.1：设置页大幅精简，降低操作难度——删掉 Java 手动路径 / 自动开关、内存滑杆与预设、下载源、输入法修复、自动备份开关与间隔、多开、启动动画、模组预检、聊天过滤、JVM 模板、更新地址和保存按钮，全部改为自动；设置页只保留游戏目录、进服地址、启动器语言、开机自启等常用项，改完立即自动保存；关窗自动缩到托盘、游戏内语言自动跟随启动器；启动页「设备隔离」开关按反馈保留可手动勾选；优化启动与设置页读写。Windows 支持从 1.8.1–1.8.4、1.8.5–1.9.0 增量升级。",
   "patches": {
     "1.8.1": {
-      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
-      "size": 32443727,
-      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
+      "size": 32433172,
+      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
     },
     "1.8.2": {
-      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
-      "size": 32443727,
-      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
+      "size": 32433172,
+      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
     },
     "1.8.3": {
-      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
-      "size": 32443727,
-      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
+      "size": 32433172,
+      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
     },
     "1.8.4": {
-      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
-      "size": 32443727,
-      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
+      "size": 32433172,
+      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
     },
     "1.8.5": {
-      "url": "https://aka.doubaocdn.com/s/xL8q80kgtX",
-      "size": 32436608,
-      "sha256": "AE9E8F1EC326A50089CAC0AD372D4199B666827F1EA65169F1D3B6679FBBD7E7"
+      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
+      "size": 32426053,
+      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
     },
     "1.8.6": {
-      "url": "https://aka.doubaocdn.com/s/xL8q80kgtX",
-      "size": 32436608,
-      "sha256": "AE9E8F1EC326A50089CAC0AD372D4199B666827F1EA65169F1D3B6679FBBD7E7"
+      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
+      "size": 32426053,
+      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
     },
     "1.8.7": {
-      "url": "https://aka.doubaocdn.com/s/xL8q80kgtX",
-      "size": 32436608,
-      "sha256": "AE9E8F1EC326A50089CAC0AD372D4199B666827F1EA65169F1D3B6679FBBD7E7"
+      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
+      "size": 32426053,
+      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+    },
+    "1.8.8": {
+      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
+      "size": 32426053,
+      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+    },
+    "1.8.9": {
+      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
+      "size": 32426053,
+      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+    },
+    "1.9.0": {
+      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
+      "size": 32426053,
+      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
     }
   }
 }
