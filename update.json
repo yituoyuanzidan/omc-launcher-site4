@@ -1,0 +1,53 @@
+{
+  "latest": "1.8.8",
+  "pc_url": "https://aka.doubaocdn.com/s/wUXeBYc0QV",
+  "setup_url": "https://aka.doubaocdn.com/s/U187IIDnEu",
+  "zip_url": "https://aka.doubaocdn.com/s/wUXeBYc0QV",
+  "sha256": "848DC2B005B176111DED817C5AE7000A49AC683E562518D61D33C014EBD94177",
+  "size": 325799695,
+  "setup_sha256": "DAF7EF25D7949E4F009A1E1CE7E2332DAE0D3C06943DA756C2413E53E9477B04",
+  "setup_size": 325924352,
+  "src_url": "https://aka.doubaocdn.com/s/IPZwvcxYel",
+  "src_sha256": "47315E17B0C4F75824075CE0B53114144B2D1E2326C3BB79141D52A8E0E5F14D",
+  "src_size": 70700638,
+  "mobile_url": "https://aka.doubaocdn.com/s/C6DOvK3V1v",
+  "mobile_src_url": "https://aka.doubaocdn.com/s/IlsddQFIIN",
+  "notes": "1.8.8：界面操作和弹窗动效向 PCL 看齐——所有按钮鼠标移上去平滑变亮、按下去回弹，左侧导航、分类筛选和主按钮在浅色 / 樱花 / 天空主题下都有清晰反馈，键盘空格 / 回车也有按压反馈；切换页面改为横向滑入 + 淡入（后退反向滑入），启动打开主界面首个页面同步滑出，启动游戏时弹出的进度小窗也从下方轻微上滑并淡入出现；检查更新更稳：官网（GitHub Pages）打不开或连接很慢时，自动改用备用镜像线路（jsDelivr 两个节点 + GitHub 原始地址）读取更新清单；顺带修复切换页面后左侧导航高亮对不上、皮肤页首次打开重复刷新等问题。Windows 支持从 1.8.1–1.8.4、1.8.5–1.8.7 增量升级。",
+  "patches": {
+    "1.8.1": {
+      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
+      "size": 32443727,
+      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+    },
+    "1.8.2": {
+      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
+      "size": 32443727,
+      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+    },
+    "1.8.3": {
+      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
+      "size": 32443727,
+      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+    },
+    "1.8.4": {
+      "url": "https://aka.doubaocdn.com/s/shmBuLOtbW",
+      "size": 32443727,
+      "sha256": "73C88CF909501C21DFDDD60D519242FE10BF05884E587E937A6C2023F2C16AF4"
+    },
+    "1.8.5": {
+      "url": "https://aka.doubaocdn.com/s/xL8q80kgtX",
+      "size": 32436608,
+      "sha256": "AE9E8F1EC326A50089CAC0AD372D4199B666827F1EA65169F1D3B6679FBBD7E7"
+    },
+    "1.8.6": {
+      "url": "https://aka.doubaocdn.com/s/xL8q80kgtX",
+      "size": 32436608,
+      "sha256": "AE9E8F1EC326A50089CAC0AD372D4199B666827F1EA65169F1D3B6679FBBD7E7"
+    },
+    "1.8.7": {
+      "url": "https://aka.doubaocdn.com/s/xL8q80kgtX",
+      "size": 32436608,
+      "sha256": "AE9E8F1EC326A50089CAC0AD372D4199B666827F1EA65169F1D3B6679FBBD7E7"
+    }
+  }
+}
