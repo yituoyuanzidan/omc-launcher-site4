@@ -1,68 +1,78 @@
 {
-  "latest": "1.9.1",
-  "pc_url": "https://aka.doubaocdn.com/s/sclqZEP6fs",
-  "setup_url": "https://aka.doubaocdn.com/s/ApLsSSc5Im",
-  "zip_url": "https://aka.doubaocdn.com/s/sclqZEP6fs",
-  "sha256": "576385CBFD459233B4E6F6973923ECA981E5D1F3E32AA9316263C264A02B283E",
-  "size": 325789140,
-  "setup_sha256": "F6BE09AA5D9417E1175F6883588B3229094826E6164BA00BFD7398F388348FEB",
-  "setup_size": 325914112,
-  "src_url": "https://aka.doubaocdn.com/s/UgVUWbZ6Fr",
-  "src_sha256": "445DEDA67DF68393BB165D5E15F91A87E47280B2881AB9CA742BDCE8C47826AD",
-  "src_size": 70997757,
+  "latest": "1.9.3",
+  "pc_url": "https://aka.doubaocdn.com/s/ZKer8YcQrT",
+  "setup_url": "https://aka.doubaocdn.com/s/LQxQRNCJTb",
+  "zip_url": "https://aka.doubaocdn.com/s/ZKer8YcQrT",
+  "sha256": "1D9A403F0F06B0D19ED3D968189B735AF757D2E4741EB5932E84CD464E60FADF",
+  "size": 325785422,
+  "setup_sha256": "7F725FF71CFD8C6D93EB4881AAF1E89986425532A8D7EE836E32089508218D05",
+  "setup_size": 325910016,
+  "src_url": "https://aka.doubaocdn.com/s/vurcZAYYgi",
+  "src_sha256": "907FACF2FE2032216A86AF46CA79552A191E52D67C53B691EE114899C5F4F9B4",
+  "src_size": 71292517,
   "mobile_url": "https://aka.doubaocdn.com/s/C6DOvK3V1v",
   "mobile_src_url": "https://aka.doubaocdn.com/s/IlsddQFIIN",
-  "notes": "1.9.1：设置页大幅精简，降低操作难度——删掉 Java 手动路径 / 自动开关、内存滑杆与预设、下载源、输入法修复、自动备份开关与间隔、多开、启动动画、模组预检、聊天过滤、JVM 模板、更新地址和保存按钮，全部改为自动；设置页只保留游戏目录、进服地址、启动器语言、开机自启等常用项，改完立即自动保存；关窗自动缩到托盘、游戏内语言自动跟随启动器；启动页「设备隔离」开关按反馈保留可手动勾选；优化启动与设置页读写。Windows 支持从 1.8.1–1.8.4、1.8.5–1.9.0 增量升级。",
+  "notes": "1.9.3：重做邮件界面，列表改双行卡片、正文独立亮色卡片并加大字号，修复邮件暗淡看不清；整体界面提亮，副标题、输入框、列表、按钮和正文对比度更高；修复侧栏邮件未读角标不显示、更新后不发新版本邮件等问题。本版同时包含 1.9.2 的自动更新改进：打开启动器发现新版本会自动下载、校验并自动重启换上，并清理了各功能界面的说明和注释文字。Windows 支持从 1.8.1–1.8.4、1.8.5–1.9.2 增量升级。",
   "patches": {
     "1.8.1": {
-      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
-      "size": 32433172,
-      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
+      "url": "https://aka.doubaocdn.com/s/Uvxus5WTS5",
+      "size": 32429454,
+      "sha256": "08BC552A4D09EF9628A6663EBC7A9F87FBAFF14A0DB8D493A9068735CF8B1540"
     },
     "1.8.2": {
-      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
-      "size": 32433172,
-      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
+      "url": "https://aka.doubaocdn.com/s/Uvxus5WTS5",
+      "size": 32429454,
+      "sha256": "08BC552A4D09EF9628A6663EBC7A9F87FBAFF14A0DB8D493A9068735CF8B1540"
     },
     "1.8.3": {
-      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
-      "size": 32433172,
-      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
+      "url": "https://aka.doubaocdn.com/s/Uvxus5WTS5",
+      "size": 32429454,
+      "sha256": "08BC552A4D09EF9628A6663EBC7A9F87FBAFF14A0DB8D493A9068735CF8B1540"
     },
     "1.8.4": {
-      "url": "https://aka.doubaocdn.com/s/cG4fzLbmxR",
-      "size": 32433172,
-      "sha256": "6BE90945B914AAF44C6C9EC01816CC50182139092FEE89CC5588142BF794B9D1"
+      "url": "https://aka.doubaocdn.com/s/Uvxus5WTS5",
+      "size": 32429454,
+      "sha256": "08BC552A4D09EF9628A6663EBC7A9F87FBAFF14A0DB8D493A9068735CF8B1540"
     },
     "1.8.5": {
-      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
-      "size": 32426053,
-      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
     },
     "1.8.6": {
-      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
-      "size": 32426053,
-      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
     },
     "1.8.7": {
-      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
-      "size": 32426053,
-      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
     },
     "1.8.8": {
-      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
-      "size": 32426053,
-      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
     },
     "1.8.9": {
-      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
-      "size": 32426053,
-      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
     },
     "1.9.0": {
-      "url": "https://aka.doubaocdn.com/s/HYYcS1IVO2",
-      "size": 32426053,
-      "sha256": "021F4C288F74047AC8C034CDC4C96E5B8E96BE9C3E06C77CB22727D4CCB871F9"
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
+    },
+    "1.9.1": {
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
+    },
+    "1.9.2": {
+      "url": "https://aka.doubaocdn.com/s/tAd7pOL3wX",
+      "size": 32422335,
+      "sha256": "82547FBBA38E1A1DE1D7B1374C6AB9C671710D737AFFE7D8E94AE5E1740F7F2E"
     }
   }
 }
